@@ -1,0 +1,124 @@
+{
+  "task": "App<->board LE Audio ASCS bridge verification (stage3b)",
+  "generated_at": "2026-11-24T10:06:00+08:00",
+  "board": {
+    "expected_image": "nsh-n4-lea (R2 image 8ee79add, build 08:29)",
+    "verified": "yes: sys fw 1.4.2 hw 1.0.0 build 2026-11-24 08:29:19; boot log 'lea_zb: stage1 ready (ASC SVC + PACS caps)'",
+    "sn": "FC6508491B58",
+    "port": "/dev/ttyUSB1",
+    "uname": "NuttX 0.0.0 e987a81c32c-dirty Nov 24 2026 07:33:35 arm nsh"
+  },
+  "phone": {
+    "serial": "b42655d9",
+    "model": "Xiaomi 2211133C (fuxi)",
+    "os": "MIUI/HyperOS Android 13+, debug APK",
+    "apk_sha256": "9fd1eabbc793cb69f3f3eee618a30734f0a5c8f5109b2e6573ec2471141f6b4e"
+  },
+  "steps": [
+    {
+      "op": "install",
+      "command": "adb -s b42655d9 install -r build/app/outputs/flutter-apk/app-debug.apk",
+      "exit_code": 0,
+      "passed": true,
+      "evidence": "Performing Streamed Install / Success; pm grant BLUETOOTH_CONNECT+SCAN granted=true; am start MainActivity ok; dumpsys package lists com.sifli.ble_debugger/.LeaTestReceiver action com.sifli.ble_debugger.LEA"
+    },
+    {
+      "op": "board_pair_window",
+      "command": "ctl pair open 600",
+      "exit_code": 0,
+      "passed": true,
+      "evidence": "pair: window open 600s; ble_companion: bondable_le=1 ret=0; adv discoverable (pair window; 200 ms)"
+    },
+    {
+      "op": "connect",
+      "command": "am broadcast ... --es op connect --es addr FC:65:08:49:1B:58",
+      "exit_code": 0,
+      "passed": true,
+      "evidence": "app: LEA: connect ok addr=FC:65:08:49:1B:58 mtu=247 (09:38:16, 10:02:09); board: zblue_on_connected err:0 + ACL CONNECTION_STATE_CONNECTED + ble_companion: phone connected (prior attempt) / conn_upd itv=15ms"
+    },
+    {
+      "op": "bond",
+      "command": "am broadcast ... --es op bond --es addr FC:65:08:49:1B:58 (+ system pairing prompts tapped via adb)",
+      "exit_code": 0,
+      "passed": true,
+      "evidence": "phone: CBACK Bond state changed bt_status:success bond_state:2 at 09:38:33.649; phone Bonded devices includes XX:XX:XX:XX:1B:58 [LE] Helm One; board: zblue_on_security_changed level: 4 + zblue_on_pairing_complete bonding_flag: true (t=4097); app final session: 'bond pre state=bonded' / 'bond skipped: already bonded' (10:02:42). Pairing needed 2 MIUI prompts: consent + numeric-comparison passkey 491393; first attempts failed with SMP_RSP_TIMEOUT when prompts were not tapped within 30 s."
+    },
+    {
+      "op": "discover",
+      "command": "am broadcast ... --es op discover --es addr FC:65:08:49:1B:58",
+      "exit_code": 0,
+      "passed": true,
+      "evidence": "app: discover ok services=5; service 184e (ASCS) chars=[2bc6,2bc4,2bc5]; discover: CP 0x2BC6 ready; discover: Sink ASE 0x2BC4 ready (10:02:45)"
+    },
+    {
+      "op": "ase_config",
+      "command": "am broadcast ... --es op ase_config --es addr ... --ei ase 1",
+      "exit_code": 0,
+      "passed": false,
+      "evidence": "LEA: op=ase_config error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.) at IBluetoothGatt.registerForNotification / BluetoothGatt.setCharacteristicNotification (FlutterBluePlusPlugin.java:1148); no CP write tx, board saw no ase config"
+    },
+    {
+      "op": "ase_qos",
+      "command": "am broadcast ... --es op ase_qos --es addr ... --ei ase 1",
+      "exit_code": 0,
+      "passed": false,
+      "evidence": "same BLUETOOTH_PRIVILEGED SecurityException (registerForNotification) at 10:02:48; no board ase qos log"
+    },
+    {
+      "op": "ase_enable",
+      "command": "am broadcast ... --es op ase_enable --es addr ... --ei ase 1",
+      "exit_code": 0,
+      "passed": false,
+      "evidence": "same BLUETOOTH_PRIVILEGED SecurityException (registerForNotification) at 10:02:50; no board ase enable log"
+    },
+    {
+      "op": "read_ase",
+      "command": "am broadcast ... --es op read_ase --es addr ...",
+      "exit_code": 0,
+      "passed": false,
+      "evidence": "09:39:28: PlatformException(androidException, SecurityException BLUETOOTH_PRIVILEGED) at IBluetoothGatt.readCharacteristic / BluetoothGatt.readCharacteristic; later attempts: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false)"
+    },
+    {
+      "op": "ui_fallback_write",
+      "command": "app UI: ASCS CP 0x2BC6 send sheet, hex 0101010A0206000000000E02010802020105030100000003046400, Default (write with response)",
+      "exit_code": 0,
+      "passed": false,
+      "evidence": "app snackbar '发送失败'; no board ATT write / lea_zb ase config. Not via LEA bridge, recorded only as extra diagnostic."
+    }
+  ],
+  "criteria": [
+    {
+      "name": "receiver triggered (LEA_TEST broadcast)",
+      "pass": true,
+      "evidence": "logcat: LEA_TEST: broadcast op=connect extras=(op=connect,addr=FC:65:08:49:1B:58) at 09:25:28.802 and every later op; dart ... delivered op=... result=true"
+    },
+    {
+      "name": "connection established",
+      "pass": true,
+      "evidence": "app connect ok mtu=247; board zblue_on_connected err:0 + ACL CONNECTION_STATE_CONNECTED + ble_companion phone connected"
+    },
+    {
+      "name": "bond / link encrypted",
+      "pass": true,
+      "evidence": "phone Bonded devices: XX:XX:XX:XX:1B:58 [LE] Helm One; CBACK bond_state:2 success 09:38:33; board zblue_on_security_changed level: 4, zblue_on_pairing_complete bonding_flag: true"
+    },
+    {
+      "name": "ASCS discovery (CP 0x2BC6 / Sink ASE 0x2BC4)",
+      "pass": true,
+      "evidence": "discover ok services=5; service 184e (ASCS) chars=[2bc6,2bc4,2bc5]; CP/Sink ASE ready"
+    },
+    {
+      "name": "board ASCS Config/QoS/Enable logs or CP response 0x00",
+      "pass": false,
+      "evidence": "none: grep -c 'lea_zb: ase' board log = 0; CP writes never sent because setCharacteristicNotification throws BLUETOOTH_PRIVILEGED"
+    },
+    {
+      "name": "ASE state 1->2->3 progression",
+      "pass": false,
+      "evidence": "no ASE state observed; read_ase blocked by BLUETOOTH_PRIVILEGED / gatt.readCharacteristic returned false; no board asc/ase state logs"
+    }
+  ],
+  "ase_state_sequence": [],
+  "verdict": "FAIL",
+  "note": "Board image and bond are correct; connect/bond/discover pass. All ASCS control-plane operations are blocked on the phone: MIUI gates BluetoothGatt.readCharacteristic and BluetoothGatt.setCharacteristicNotification (used by the bridge to enable CP notify before every write) behind android.permission.BLUETOOTH_PRIVILEGED, which is a system permission and cannot be granted via 'pm grant' (SecurityException: not a changeable permission type); no root (su missing). Because the bridge enables CP notify before writing, ase_config/ase_qos/ase_enable never reach the board, so no lea_zb ase config/qos/enable logs and no ASE state progression exist. A direct write from the app's characteristic sheet also returned '发送失败' with no board ATT write. Recommend re-running on a phone whose Bluetooth stack does not enforce BLUETOOTH_PRIVILEGED for GATT client read/notify, or granting the app platform signature/priv-app status."
+}

@@ -9,7 +9,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 #   - 构建号为日期滚动 YYYYMMDD（构建前运行 scripts/sync_version.sh）
 #   - 完整形如 1.0.0+20260722 → Android versionName / versionCode
 # 也可：flutter build apk --build-name=1.0.0 --build-number=20260722
-version: 1.0.2+202607241045
+version: 1.0.2+202611261142
 
 environment:
   sdk: ^3.12.2
@@ -47,6 +47,8 @@ dependencies:
   wakelock_plus: ^1.7.0
   package_info_plus: ^10.2.1
   url_launcher: ^6.3.2
+  # 文件页上传：系统文件选择器（SAF，无需存储权限）。
+  file_selector: ^1.1.0
 
 dev_dependencies:
   flutter_test:

@@ -84,7 +84,8 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgAdvValue: 'VALUE',
   LocaleKeys.dbgAdvEmpty: 'No advertisement fields',
   LocaleKeys.dbgAdvGroup: 'Adv group @n',
-  LocaleKeys.dbgAdvGroupsCount: 'Recorded @n / @max groups (duplicates ignored)',
+  LocaleKeys.dbgAdvGroupsCount:
+      'Recorded @n / @max groups (duplicates ignored)',
   LocaleKeys.dbgHiddenTitle: 'Hidden devices',
   LocaleKeys.dbgHiddenEmpty: 'No hidden devices',
   LocaleKeys.dbgUnhide: 'Unhide',
@@ -174,7 +175,8 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgSimCustomTitle: 'Custom',
   LocaleKeys.dbgSimCustomSub: 'Create, share and import devices',
   LocaleKeys.dbgSimCustomEntryHint: 'Open list: create / share / import',
-  LocaleKeys.dbgSimCustomGoHint: 'Open Custom above to pick or create a device first',
+  LocaleKeys.dbgSimCustomGoHint:
+      'Open Custom above to pick or create a device first',
   LocaleKeys.dbgSimCustomPageHint:
       'Config name is for local management; BLE name is advertised',
   LocaleKeys.dbgSimCustomListTitle: 'Custom devices',
@@ -184,8 +186,7 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgSimCustomImport: 'Import',
   LocaleKeys.dbgSimCustomShare: 'Share',
   LocaleKeys.dbgSimCustomDelete: 'Delete device',
-  LocaleKeys.dbgSimCustomDeleteBody:
-      'Delete "@name"? This cannot be undone.',
+  LocaleKeys.dbgSimCustomDeleteBody: 'Delete "@name"? This cannot be undone.',
   LocaleKeys.dbgSimCustomImportTitle: 'Import device',
   LocaleKeys.dbgSimCustomImportHint:
       'Paste shared JSON text, or import from clipboard',
@@ -194,7 +195,8 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgSimCustomImportFail: 'Import failed: invalid config',
   LocaleKeys.dbgSimCustomActive: 'Active',
   LocaleKeys.dbgSimCustomSvcCount: '@n services',
-  LocaleKeys.dbgSimCustomBusyAdv: 'Stop advertising before switching or creating',
+  LocaleKeys.dbgSimCustomBusyAdv:
+      'Stop advertising before switching or creating',
   LocaleKeys.dbgSimCustomConfigName: 'Config name',
   LocaleKeys.dbgSimCustomBleName: 'BLE name',
   LocaleKeys.dbgSimCustomShareCopy: 'Copy JSON',
@@ -226,7 +228,8 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgSimBattDrain: 'Auto drain',
   LocaleKeys.dbgSimHrHint:
       'Notifies Heart Rate Measurement each second; host must enable notify',
-  LocaleKeys.dbgSimCadenceHint: 'Pushes CSC Measurement (crank revs) each second',
+  LocaleKeys.dbgSimCadenceHint:
+      'Pushes CSC Measurement (crank revs) each second',
   LocaleKeys.dbgSimRscHint: 'Pushes instantaneous speed and cadence',
   LocaleKeys.dbgSimPowerHint: 'Pushes instantaneous power (W)',
   LocaleKeys.dbgSimThermoHint: 'Indicates temperature periodically',
@@ -325,9 +328,11 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgShareLog: 'Share log',
   LocaleKeys.dbgLogExportModeTitle: 'Choose log format',
   LocaleKeys.dbgLogExportRaw: 'Raw data',
-  LocaleKeys.dbgLogExportRawHint: 'Real binary bytes (e.g. CR/LF), not HEX text',
+  LocaleKeys.dbgLogExportRawHint:
+      'Real binary bytes (e.g. CR/LF), not HEX text',
   LocaleKeys.dbgLogExportDisplay: 'Display data',
-  LocaleKeys.dbgLogExportDisplayHint: 'As currently shown (HEX/timestamps etc.)',
+  LocaleKeys.dbgLogExportDisplayHint:
+      'As currently shown (HEX/timestamps etc.)',
   LocaleKeys.dbgLogExportSaved: 'Saved to @path',
   LocaleKeys.dbgLogExportFailed: 'Export failed: @error',
   LocaleKeys.dbgModifyMtu: 'Change MTU',
@@ -341,6 +346,91 @@ const Map<String, String> enUs = {
   LocaleKeys.dbgLogDiscovering: 'Connected, discovering services...',
   LocaleKeys.dbgLogDiscovered: 'Connected, services discovered',
   LocaleKeys.dbgLogConnectFailed: 'Connect failed',
+  LocaleKeys.dbgFsTab: 'Files',
+  LocaleKeys.dbgFsTitle: 'File transfer',
+  LocaleKeys.dbgFsNoDevice: 'No BLE device connected',
+  LocaleKeys.dbgFsNoDeviceHint:
+      'Connect a device on the Devices tab, then come back to manage its files',
+  LocaleKeys.dbgFsConnecting: 'Preparing file service…',
+  LocaleKeys.dbgFsDisconnected: 'Disconnected',
+  LocaleKeys.dbgFsDisconnectedHint:
+      'The device connection is gone, file access is unavailable. Try reconnecting.',
+  LocaleKeys.dbgFsReconnect: 'Reconnect',
+  LocaleKeys.dbgFsSelectDevice: 'Select device',
+  LocaleKeys.dbgFsUp: 'Up',
+  LocaleKeys.dbgFsDir: 'Folder',
+  LocaleKeys.dbgFsEmptyDir: 'Empty folder',
+  LocaleKeys.dbgFsEmptyDirHint: 'Upload a file or create a folder',
+  LocaleKeys.dbgFsUpload: 'Upload',
+  LocaleKeys.dbgFsDownload: 'Download',
+  LocaleKeys.dbgFsMkdir: 'New folder',
+  LocaleKeys.dbgFsDelete: 'Delete',
+  LocaleKeys.dbgFsRename: 'Rename',
+  LocaleKeys.dbgFsMore: 'More',
+  LocaleKeys.dbgFsPair: 'Pair',
+  LocaleKeys.dbgFsPaired: 'Paired',
+  LocaleKeys.dbgFsUnpaired: 'Not paired',
+  LocaleKeys.dbgFsPairTitle: 'Encrypted link required',
+  LocaleKeys.dbgFsPairBody:
+      'The device file service (0xFF10, characteristics 0xFF15/0xFF16) '
+      'requires an encrypted link. Pair with the device now? '
+      'Confirm the system pairing prompt.',
+  LocaleKeys.dbgFsPairLater: 'Later',
+  LocaleKeys.dbgFsPairFailed: 'Pairing failed: @error',
+  LocaleKeys.dbgFsPairNeeded: 'Not paired: the device may reject file I/O',
+  LocaleKeys.dbgFsMtu: 'MTU @mtu',
+  LocaleKeys.dbgFsItemCount: '@n items',
+  LocaleKeys.dbgFsTotalSize: '@size total',
+  LocaleKeys.dbgFsDeleteFileBody: 'Delete file "@name" (@size)?',
+  LocaleKeys.dbgFsDeleteDirBody: 'Delete empty folder "@name"?',
+  LocaleKeys.dbgFsNewFolderTitle: 'New folder',
+  LocaleKeys.dbgFsNewFolderHint: 'Folder name',
+  LocaleKeys.dbgFsRenameTitle: 'Rename',
+  LocaleKeys.dbgFsRenameHint: 'New name',
+  LocaleKeys.dbgFsCreate: 'Create',
+  LocaleKeys.dbgFsApply: 'OK',
+  LocaleKeys.dbgFsInvalidName:
+      'Invalid name: must not be empty or contain / or \\',
+  LocaleKeys.dbgFsUploading: 'Uploading @name',
+  LocaleKeys.dbgFsDownloading: 'Downloading @name',
+  LocaleKeys.dbgFsDownloaded: 'Saved to @path (CRC32 @crc)',
+  LocaleKeys.dbgFsUploaded: 'Uploaded @name (@size)',
+  LocaleKeys.dbgFsDeleted: 'Deleted @name',
+  LocaleKeys.dbgFsMkdirDone: 'Created folder @name',
+  LocaleKeys.dbgFsRenamed: 'Renamed to @name',
+  LocaleKeys.dbgFsOpFailed: 'Operation failed: @error',
+  LocaleKeys.dbgFsNoService: 'File service unavailable',
+  LocaleKeys.dbgFsRetry: 'Retry',
+  LocaleKeys.dbgFsErrEio:
+      '@error. Usually a dropped frame or device buffer overrun; tap Retry to '
+      'resume from the device .part offset.',
+  LocaleKeys.dbgFsErrLink:
+      'File channel unavailable: @error. Check connection/pairing and retry.',
+  LocaleKeys.dbgFsErrTimeout:
+      'Device response timed out: @error. Check the connection and retry.',
+  LocaleKeys.dbgFsErrStall:
+      'Transfer made no progress for @s s and was aborted; tap Retry to resume.',
+  LocaleKeys.dbgFsDevStatus: 'Device status',
+  LocaleKeys.dbgFsStatusSubscribed: 'subscribed',
+  LocaleKeys.dbgFsStatusNotSubscribed: 'not subscribed',
+  LocaleKeys.dbgFsStatusEmpty:
+      'No FF12 status yet (connect and wait for heartbeat)',
+  LocaleKeys.dbgFsLastNotify: 'last',
+  LocaleKeys.dbgFsBattery: 'battery',
+  LocaleKeys.dbgFsUptime: 'uptime',
+  LocaleKeys.dbgFsStorageFree: 'free',
+  LocaleKeys.dbgFsPeriodic: 'Periodic read (60 s)',
+  LocaleKeys.dbgFsPeriodicHint:
+      'Every 60 s: LIST / and READ /settings/run using its STAT size; short reads resume automatically',
+  LocaleKeys.dbgFsPeriodicOk: 'ok',
+  LocaleKeys.dbgFsPeriodicFail: 'fail',
+  LocaleKeys.dbgFsPeriodicSkip: 'skip',
+  LocaleKeys.dbgFsPeriodicLast: 'last',
+  LocaleKeys.dbgFsPeriodicIdle: 'off',
+  LocaleKeys.dbgFsPeriodicStable: 'read stable',
+  LocaleKeys.dbgFsPeriodicResultOk:
+      'OK @size B CRC32 @crc · retry @retry@stable · @ms ms',
+  LocaleKeys.dbgFsPeriodicResultFail: 'FAIL @error (@ms ms)',
   LocaleKeys.logTitle: 'Local logs',
   LocaleKeys.logDir: 'Dir: @path',
   LocaleKeys.logEmpty: 'No log files yet',

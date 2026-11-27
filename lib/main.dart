@@ -10,6 +10,7 @@ import 'package:sifli_companion/app/app_pages.dart';
 import 'package:sifli_companion/app/app_routes.dart';
 import 'package:sifli_companion/ble/ble_keep_awake.dart';
 import 'package:sifli_companion/ble/ble_manager.dart';
+import 'package:sifli_companion/ble/lea_test_bridge.dart';
 import 'package:sifli_companion/db/db_manager.dart';
 import 'package:sifli_companion/i18n/app_locale.dart';
 import 'package:sifli_companion/i18n/app_translations.dart';
@@ -43,6 +44,7 @@ void main() {
 
     FlutterBluePlus.setLogLevel(LogLevel.none);
     await BleManager().init();
+    await LeaTestBridge.instance.init();
     await CacheData().initInfo();
     await DBManager().initDB();
     await BleKeepAwake().init();

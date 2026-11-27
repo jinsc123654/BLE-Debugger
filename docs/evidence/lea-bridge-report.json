@@ -1,0 +1,106 @@
+{
+  "task": "LE Audio ASCS adb test bridge",
+  "project_root": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger",
+  "generated_at": "2026-11-24T09:22:57+08:00",
+  "files": [
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/android/app/src/main/kotlin/com/sifli/ble_debugger/LeaTestReceiver.kt",
+      "sha256": "14f1dc863fb0f19f44a9feacc39cab05995ba324a6ec291eb26db634cd783dde"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/android/app/src/main/kotlin/com/sifli/ble_debugger/MainActivity.kt",
+      "sha256": "be141bab4eba61013643024d44711d1af7d0e5d178b7db71dc7f67d7a9a14ec5"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/android/app/src/main/AndroidManifest.xml",
+      "sha256": "76835c8ee0bde9a47dae00a827e5af1ce49f32e5a4adbbbe93a12ed614223566"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/lib/ble/lea_test_bridge.dart",
+      "sha256": "521e5d34f27b16c7d500c069b0e842a714fe8d016c5a0576977bb70f95e3c3a4"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/lib/main.dart",
+      "sha256": "b8c4b6c8b69ee41586dd52d9813bfffd29daa16c10b894ae989eaffa29285e02"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/pubspec.yaml",
+      "sha256": "20fc5cb094b89f64d66cc9025e55aaf908f9d22da5851b7107a70f83a878623f"
+    },
+    {
+      "path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/docs/lea-test-bridge.md",
+      "sha256": "ceff3c2af6cf7eae38c3f7c32dbe63a856f86a0360fdb698f63198576e8eabd7"
+    }
+  ],
+  "build": {
+    "cmd": "./scripts/build.sh apk --debug",
+    "rc": 0,
+    "apk_path": "/home/jinsc/Desktop_My/work/my_work/BLE-Debugger/build/app/outputs/flutter-apk/app-debug.apk",
+    "apk_sha256": "9fd1eabbc793cb69f3f3eee618a30734f0a5c8f5109b2e6573ec2471141f6b4e"
+  },
+  "checks": [
+    {
+      "id": "flutter_analyze",
+      "pass": true,
+      "evidence": "flutter analyze -> 'No issues found! (ran in 2.0s)'"
+    },
+    {
+      "id": "debug_build",
+      "pass": true,
+      "evidence": "flutter build apk --debug rc=0; Gradle assembleDebug finished in 11.4s (incremental after source fix); 'Built build/app/outputs/flutter-apk/app-debug.apk' (versionName=1.0.2+20261124)"
+    },
+    {
+      "id": "receiver_merged",
+      "pass": true,
+      "evidence": "build/app/intermediates/merged_manifest/debug/processDebugMainManifest/AndroidManifest.xml:104-109 contains com.sifli.ble_debugger.LeaTestReceiver exported=true with action com.sifli.ble_debugger.LEA"
+    },
+    {
+      "id": "receiver_packaged_in_apk",
+      "pass": true,
+      "evidence": "unzip -p app-debug.apk classes13.dex | strings | grep -c LeaTestReceiver = 24; compiled classes under build/app/tmp/kotlin-classes/debug/com/sifli/ble_debugger/LeaTestReceiver.class + LeaCommandBus.class"
+    },
+    {
+      "id": "native_channel_attached",
+      "pass": true,
+      "evidence": "MainActivity.kt:102-117 creates MethodChannel(LeaCommandBus.CHANNEL='ble_debugger/lea') and calls LeaCommandBus.attach; receiver enqueues until attach; onNewIntent:124 and onDestroy:132 handle lifecycle"
+    },
+    {
+      "id": "parameter_parsing",
+      "pass": true,
+      "evidence": "LeaTestReceiver.parseIntent parses op/addr/ase/cfg/meta/cig/cis/sdu_interval/max_sdu/rtn/latency/pd (+optional phy) from --es/--ei, lowercases op, queues in LeaCommandBus"
+    },
+    {
+      "id": "dart_bridge_init",
+      "pass": true,
+      "evidence": "lib/main.dart:47 awaits LeaTestBridge.instance.init() after BleManager().init(); bridge registers MethodChannel handler and serial _busy queue"
+    },
+    {
+      "id": "default_packets",
+      "pass": true,
+      "evidence": "lea_test_bridge.dart:3-pass discovery prefers service 0x184E then falls back to all services; Config=01 01 01 0A 02 06 00 00 00 00 10 + 16B CSC (27B); QoS=02 01 01 00 00 10 27 00 00 02 64 00 02 64 00 40 9C 00 (18B); Enable=03 01 01 04 03 02 06 00 (8B); cfg overrides CSC, meta overrides Enable metadata; writes use withoutResponse=false and allowLongWrite when mtu<30"
+    },
+    {
+      "id": "no_new_dependencies",
+      "pass": true,
+      "evidence": "git diff pubspec.yaml only version line 1.0.2+202607241045 -> 1.0.2+20261124 (sync_version.sh during build); dependency list untouched"
+    },
+    {
+      "id": "no_ui_changes",
+      "pass": true,
+      "evidence": "git status shows only AndroidManifest.kt/MainActivity.kt/lib/main.dart/pubspec.yaml modified and LeaTestReceiver.kt/lea_test_bridge.dart added; no lib/ui or BleManager changes"
+    }
+  ],
+  "residual": [
+    "只验证了静态分析、Kotlin/Flutter 编译与 APK 产物；按约束未安装到手机、未跑板卡串口，ASCS 实际写入/响应与 ASE 状态推进未做设备侧验证。",
+    "App 只做 ASCS 控制面，不创建 CIS、不建立 ISO 数据通路、不播放音频；Enable 后 ASE 可能停在 enabling/streaming 而无音频。",
+    "广播命令仅在 LeaCommandBus 内存队列缓存（上限 32 条），进程被杀即丢失；广播不会自动拉起 Flutter 引擎。",
+    "多数 zblue 栈要求 bond/加密后才允许写 ASCS；配对弹框需用户点一次确认，程序不能代替。",
+    "运行时权限 BLUETOOTH_SCAN/BLUETOOTH_CONNECT 需先用 UI 授予或 adb pm grant，否则 connect 直接失败。",
+    "latency 单个 extra 同时覆盖 Config target latency（默认 10）和 QoS max transport latency（默认 100），无法分别指定。",
+    "status 的 enc= 按 bond 推断，flutter_blue_plus 2.3.10 未暴露链路加密查询。",
+    "clearGattCache 为尽力而为；部分机型无效。控制点响应固定 5s 超时，超时不等于设备拒绝。",
+    "receiver 为 exported=true，同机任意应用可触发；仅适用于调试/测试构建。",
+    "pubspec.yaml 的版本号变化由 scripts/build.sh -> sync_version.sh 自动写入，属预期。"
+  ],
+  "verdict": "PASS"
+}

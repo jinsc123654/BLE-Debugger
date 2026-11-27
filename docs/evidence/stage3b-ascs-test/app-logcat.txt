@@ -1,0 +1,279 @@
+--------- beginning of main
+11-24 09:58:35.157 15250 15250 I LEA_TEST: broadcast op=connect extras=(op=connect,addr=FC:65:08:49:1B:58)
+11-24 09:58:35.159 15250 15250 I flutter : 20261124-095835.159 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+11-24 09:58:35.159 15250 15250 I flutter : 20261124-095835.159 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+11-24 09:58:35.164 15250 15250 I LEA_TEST: dart rx op=connect addr=FC:65:08:49:1B:58
+11-24 09:58:35.165 15250 15250 I LEA_TEST: delivered op=connect result=true
+11-24 09:58:35.165 15250 15250 I LEA_TEST: dart connect attempt 1/3 addr=FC:65:08:49:1B:58
+11-24 09:58:35.357 15250 15250 I flutter : 20261124-095835.357 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+11-24 09:58:35.358 15250 15250 I LEA_TEST: dart connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+11-24 10:00:45.446 15250 15250 I LEA_TEST: broadcast op=status extras=(op=status,addr=FC:65:08:49:1B:58)
+11-24 10:00:45.448 15250 15250 I flutter : 20261124-100045.447 [I] LEA: rx op=status addr=FC:65:08:49:1B:58
+11-24 10:00:45.450 15250 15250 I flutter : 20261124-100045.450 [I] LEA: status device=FC:65:08:49:1B:58 connected=true mtu=247 bond=bonded enc=assumed(bonded) cp=false sinkAse=false notify=false ase=n/a queued=0 busy=true managerConnections=FC:65:08:49:1B:58
+11-24 10:00:45.451 15250 15250 I LEA_TEST: dart rx op=status addr=FC:65:08:49:1B:58
+11-24 10:00:45.451 15250 15250 I LEA_TEST: delivered op=status result=true
+11-24 10:00:45.452 15250 15250 I LEA_TEST: dart status device=FC:65:08:49:1B:58 connected=true mtu=247 bond=bonded enc=assumed(bonded) cp=false sinkAse=false notify=false ase=n/a queued=0 busy=true managerConnections=FC:65:08:49:1B:58
+11-24 10:02:09.052 15250 15250 I LEA_TEST: broadcast op=connect extras=(op=connect,addr=FC:65:08:49:1B:58)
+11-24 10:02:09.053 15250 15250 I flutter : 20261124-100209.053 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+11-24 10:02:09.054 15250 15250 I flutter : 20261124-100209.054 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+11-24 10:02:09.055 15250 15250 I LEA_TEST: dart rx op=connect addr=FC:65:08:49:1B:58
+11-24 10:02:09.055 15250 15250 I LEA_TEST: delivered op=connect result=true
+11-24 10:02:09.055 15250 15250 I LEA_TEST: dart connect attempt 1/3 addr=FC:65:08:49:1B:58
+11-24 10:02:09.227 15250 15250 I flutter : 20261124-100209.227 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+11-24 10:02:09.228 15250 15250 I LEA_TEST: dart connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+11-24 10:02:42.954 15250 15250 I LEA_TEST: broadcast op=bond extras=(op=bond,addr=FC:65:08:49:1B:58)
+11-24 10:02:42.956 15250 15250 I flutter : 20261124-100242.955 [I] LEA: rx op=bond addr=FC:65:08:49:1B:58
+11-24 10:02:42.957 15250 15250 I flutter : 20261124-100242.957 [I] LEA: bond pre state=bonded
+11-24 10:02:42.958 15250 15250 I LEA_TEST: dart rx op=bond addr=FC:65:08:49:1B:58
+11-24 10:02:42.958 15250 15250 I LEA_TEST: delivered op=bond result=true
+11-24 10:02:42.959 15250 15250 I LEA_TEST: dart bond pre state=bonded
+11-24 10:02:42.959 15250 15250 I flutter : 20261124-100242.959 [I] LEA: bond skipped: already bonded
+11-24 10:02:42.960 15250 15250 I LEA_TEST: dart bond skipped: already bonded
+11-24 10:02:44.513 15250 15250 I LEA_TEST: broadcast op=discover extras=(op=discover,addr=FC:65:08:49:1B:58)
+11-24 10:02:44.514 15250 15250 I flutter : 20261124-100244.514 [I] LEA: rx op=discover addr=FC:65:08:49:1B:58
+11-24 10:02:44.515 15250 15250 I LEA_TEST: dart rx op=discover addr=FC:65:08:49:1B:58
+11-24 10:02:44.515 15250 15250 I LEA_TEST: delivered op=discover result=true
+11-24 10:02:44.518 15250 15250 I flutter : 20261124-100244.518 [I] LEA: discover: gatt cache cleared
+11-24 10:02:44.518 15250 15250 I LEA_TEST: dart discover: gatt cache cleared
+11-24 10:02:45.035 15250 15250 I flutter : 20261124-100245.035 [I] LEA: discover ok services=5
+11-24 10:02:45.036 15250 15250 I LEA_TEST: dart discover ok services=5
+11-24 10:02:45.038 15250 15250 I flutter : 20261124-100245.037 [I] LEA: service 1850 chars=[2bc9,2bca,2bcb,2bcc,2bcd,2bce]
+11-24 10:02:45.038 15250 15250 I LEA_TEST: dart service 1850 chars=[2bc9,2bca,2bcb,2bcc,2bcd,2bce]
+11-24 10:02:45.039 15250 15250 I flutter : 20261124-100245.039 [I] LEA: service 1800 chars=[2a00,2a01,2aa6,2a04]
+11-24 10:02:45.040 15250 15250 I LEA_TEST: dart service 1800 chars=[2a00,2a01,2aa6,2a04]
+11-24 10:02:45.041 15250 15250 I flutter : 20261124-100245.041 [I] LEA: service 1801 chars=[2a05]
+11-24 10:02:45.042 15250 15250 I LEA_TEST: dart service 1801 chars=[2a05]
+11-24 10:02:45.042 15250 15250 I flutter : 20261124-100245.042 [I] LEA: service ff10 chars=[ff11,ff12,ff13,ff14,ff15,ff16,ff17,ff19,ff1a]
+11-24 10:02:45.043 15250 15250 I LEA_TEST: dart service ff10 chars=[ff11,ff12,ff13,ff14,ff15,ff16,ff17,ff19,ff1a]
+11-24 10:02:45.043 15250 15250 I flutter : 20261124-100245.043 [I] LEA: service 184e (ASCS) chars=[2bc6,2bc4,2bc5]
+11-24 10:02:45.044 15250 15250 I LEA_TEST: dart service 184e (ASCS) chars=[2bc6,2bc4,2bc5]
+11-24 10:02:45.044 15250 15250 I flutter : 20261124-100245.044 [I] LEA: discover: CP 0x2BC6 ready
+11-24 10:02:45.045 15250 15250 I LEA_TEST: dart discover: CP 0x2BC6 ready
+11-24 10:02:45.046 15250 15250 I flutter : 20261124-100245.045 [I] LEA: discover: Sink ASE 0x2BC4 ready
+11-24 10:02:45.046 15250 15250 I LEA_TEST: dart discover: Sink ASE 0x2BC4 ready
+11-24 10:02:47.077 15250 15250 I LEA_TEST: broadcast op=ase_config extras=(op=ase_config,addr=FC:65:08:49:1B:58,ase=1)
+11-24 10:02:47.078 15250 15250 I flutter : 20261124-100247.078 [I] LEA: rx op=ase_config addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:47.079 15250 15250 I LEA_TEST: dart rx op=ase_config addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:47.079 15250 15250 I LEA_TEST: delivered op=ase_config result=true
+11-24 10:02:47.082 15250 15250 I flutter : 20261124-100247.082 [I] LEA: op=ase_config error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:47.082 15250 15250 I flutter : 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:47.082 15250 15250 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:47.082 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:47.082 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:47.082 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:47.082 15250 15250 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:47.082 15250 15250 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:47.082 15250 15250 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:47.082 15250 15250 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:47.082 15250 15250 I flutter : , null)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: dart op=ase_config error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:47.083 15250 15250 I LEA_TEST: , null)
+11-24 10:02:47.083 15250 15250 I flutter : 20261124-100247.083 [E] LEA: op=ase_config error
+11-24 10:02:47.084 15250 15250 I flutter : #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+11-24 10:02:47.084 15250 15250 I flutter : #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #9      LeaTestBridge._aseConfig (package:sifli_companion/ble/lea_test_bridge.dart:291:5)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:47.084 15250 15250 I flutter : #10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+11-24 10:02:47.084 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.643 15250 15250 I LEA_TEST: broadcast op=ase_qos extras=(op=ase_qos,addr=FC:65:08:49:1B:58,ase=1)
+11-24 10:02:48.644 15250 15250 I flutter : 20261124-100248.643 [I] LEA: rx op=ase_qos addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:48.645 15250 15250 I LEA_TEST: dart rx op=ase_qos addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:48.645 15250 15250 I LEA_TEST: delivered op=ase_qos result=true
+11-24 10:02:48.647 15250 15250 I flutter : 20261124-100248.647 [I] LEA: op=ase_qos error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:48.647 15250 15250 I flutter : 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:48.647 15250 15250 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:48.647 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:48.647 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:48.647 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:48.647 15250 15250 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:48.647 15250 15250 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:48.647 15250 15250 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:48.647 15250 15250 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:48.647 15250 15250 I flutter : , null)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: dart op=ase_qos error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:48.648 15250 15250 I LEA_TEST: , null)
+11-24 10:02:48.648 15250 15250 I flutter : 20261124-100248.648 [E] LEA: op=ase_qos error
+11-24 10:02:48.648 15250 15250 I flutter : #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+11-24 10:02:48.648 15250 15250 I flutter : #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #9      LeaTestBridge._aseQos (package:sifli_companion/ble/lea_test_bridge.dart:327:5)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:48.648 15250 15250 I flutter : #10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+11-24 10:02:48.648 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.203 15250 15250 I LEA_TEST: broadcast op=ase_enable extras=(op=ase_enable,addr=FC:65:08:49:1B:58,ase=1)
+11-24 10:02:50.204 15250 15250 I flutter : 20261124-100250.204 [I] LEA: rx op=ase_enable addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:50.205 15250 15250 I LEA_TEST: dart rx op=ase_enable addr=FC:65:08:49:1B:58 ase=1
+11-24 10:02:50.205 15250 15250 I LEA_TEST: delivered op=ase_enable result=true
+11-24 10:02:50.208 15250 15250 I flutter : 20261124-100250.208 [I] LEA: op=ase_enable error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:50.208 15250 15250 I flutter : 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:50.208 15250 15250 I flutter : 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:50.208 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:50.208 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:50.208 15250 15250 I flutter : 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:50.208 15250 15250 I flutter : 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:50.208 15250 15250 I flutter : 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:50.208 15250 15250 I flutter : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:50.208 15250 15250 I flutter : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:50.208 15250 15250 I flutter : , null)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: dart op=ase_enable error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Parcel.createException(Parcel.java:3345)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3328)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Parcel.readException(Parcel.java:3270)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Handler.handleCallback(Handler.java:1029)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Looper.loopOnce(Looper.java:274)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.os.Looper.loop(Looper.java:369)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at android.app.ActivityThread.main(ActivityThread.java:10085)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at java.lang.reflect.Method.invoke(Native Method)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+11-24 10:02:50.209 15250 15250 I LEA_TEST: , null)
+11-24 10:02:50.209 15250 15250 I flutter : 20261124-100250.209 [E] LEA: op=ase_enable error
+11-24 10:02:50.209 15250 15250 I flutter : #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+11-24 10:02:50.209 15250 15250 I flutter : #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #9      LeaTestBridge._aseEnable (package:sifli_companion/ble/lea_test_bridge.dart:336:5)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:50.210 15250 15250 I flutter : #10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+11-24 10:02:50.210 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.763 15250 15250 I LEA_TEST: broadcast op=read_ase extras=(op=read_ase,addr=FC:65:08:49:1B:58)
+11-24 10:02:51.764 15250 15250 I flutter : 20261124-100251.764 [I] LEA: rx op=read_ase addr=FC:65:08:49:1B:58
+11-24 10:02:51.766 15250 15250 I LEA_TEST: dart rx op=read_ase addr=FC:65:08:49:1B:58
+11-24 10:02:51.766 15250 15250 I LEA_TEST: delivered op=read_ase result=true
+11-24 10:02:51.767 15250 15250 I flutter : 20261124-100251.767 [I] LEA: op=read_ase error: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false, null, null)
+11-24 10:02:51.768 15250 15250 I LEA_TEST: dart op=read_ase error: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false, null, null)
+11-24 10:02:51.768 15250 15250 I flutter : 20261124-100251.768 [E] LEA: op=read_ase error
+11-24 10:02:51.768 15250 15250 I flutter : #0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+11-24 10:02:51.768 15250 15250 I flutter : #1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+11-24 10:02:51.768 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.768 15250 15250 I flutter : #2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.769 15250 15250 I flutter : #3      FlutterBluePlusAndroid.readCharacteristic (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:247:12)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.769 15250 15250 I flutter : #4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.769 15250 15250 I flutter : #5      BluetoothCharacteristic.read (package:flutter_blue_plus/src/bluetooth_characteristic.dart:157:7)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.769 15250 15250 I flutter : #6      LeaTestBridge._readAse (package:sifli_companion/ble/lea_test_bridge.dart:347:19)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>
+11-24 10:02:51.769 15250 15250 I flutter : #7      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+11-24 10:02:51.769 15250 15250 I flutter : <asynchronous suspension>

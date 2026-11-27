@@ -32,6 +32,9 @@ abstract class AppRoutes {
   /// 调试器：特征读写。
   static const bleDebuggerChar = '/ble/debugger/char';
 
+  /// 调试器：设备文件（BLE MTP / Companion FS）。
+  static const bleDebuggerFiles = '/ble/debugger/files';
+
   /// 调试器：外围自定义设备列表。
   static const bleDebuggerPeripheralCustom = '/ble/debugger/peripheral/custom';
 

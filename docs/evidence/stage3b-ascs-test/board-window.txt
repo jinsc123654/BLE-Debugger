@@ -1,0 +1,1284 @@
+# board serial window: /tmp/sifli-v2-1000/serial/ttyUSB1.log, uptime 3300-5900 s
+# board Helm One-1B58 sn FC6508491B58, fw 1.4.2 build 2026-11-24 08:29:19
+# lines filtered to conn/pair/bond/smp/security/encrypt/lea_zb/ase/ascs/gatt/adv, HCI debug and radio ticks removed
+nsh> [K[ 3437.555138] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3437.558175] [  INFO] sal adv ticket n=15 serving=15
+[ 3437.561467] [  INFO] ble_companion: adv down
+[ 3437.564590] [  INFO] ble_companion: pair window -> adv restart
+[ 3437.567137] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3437.570166] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3437.572781] [  INFO] sal adv ticket n=16 serving=16
+[ 3437.578713] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3437.584816] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3437.735742] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3437.740468] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3437.792727] [  INFO] ble_companion: adv active
+[ 4037.556317] [  INFO] ble_sensor: [radio] pair window OFF: cool 4000 ms then sensors reconnect
+[ 4037.564906] [  INFO] ble_companion: bondable_le=0 ret=0
+[ 4037.567786] [  INFO] sal adv ticket n=17 serving=17
+[ 4037.571515] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 4037.57[ 4037.575661] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4037.590623] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4041.558508] [  INFO] ble_sensor: [radio] pair-cool done, sensors may reconnect
+[ 4047.592634] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4049.594381] [  WARN] ble_supervisor: request adapter cycle reason=adv window=2 total=14
+[ 4049.600056] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4049.605866] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=765182 ctx_connected_after=0 why=adapter-cycle
+[ 4049.608878] [  INFO] ble_supervisor: adapter cycle begin count=5 reason=adv
+[ 4049.611743] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4049.616047] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4049.619810] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4063.542424] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4063.545949] [  INFO] ble_sensor: connect on
+[ 4063.550371] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4063.575524] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4073.579604] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4082.617866] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=17
+[ 4082.623600] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4082.629443] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4082.632399] [  INFO] ble_supervisor: adapter cycle begin count=6 reason=adv
+[ 4082.635319] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4082.639578] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4082.643305] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4096.522378] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4096.525908] [  INFO] ble_sensor: connect on
+[ 4096.530300] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4096.558918] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4106.567634] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4115.626839] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=20
+[ 4115.632593] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4115.638392] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4115.641344] [  INFO] ble_supervisor: adapter cycle begin count=7 reason=adv
+[ 4115.644271] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4115.648605] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4115.652357] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4129.432063] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4129.435589] [  INFO] ble_sensor: connect on
+[ 4129.439992] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4129.468690] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4139.478611] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4148.633332] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=23
+[ 4148.639059] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4148.644859] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4148.647826] [  INFO] ble_supervisor: adapter cycle begin count=8 reason=adv
+[ 4148.650688] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4148.654886] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4148.658574] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4162.514655] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4162.518307] [  INFO] ble_sensor: connect on
+[ 4162.522644] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4162.547882] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4172.549585] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4181.649307] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=26
+[ 4181.654993] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4181.660780] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4181.667605] [  INFO] ble_supervisor: adapter cycle begin count=9 reason=adv
+[ 4181.670559] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4181.674907] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4181.678690] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4195.630389] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4195.633908] [  INFO] ble_sensor: connect on
+[ 4195.638271] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4195.663244] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4205.668611] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4214.662361] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=29
+[ 4214.671898] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4214.677738] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4214.680700] [  INFO] ble_supervisor: adapter cycle begin count=10 reason=adv
+[ 4214.683671] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4214.688162] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4214.691760] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4228.598937] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4228.602573] [  INFO] ble_sensor: connect on
+[ 4228.606925] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4228.631979] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4238.636626] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4247.671300] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=32
+[ 4247.677128] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4247.682898] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4247.685854] [  INFO] ble_supervisor: adapter cycle begin count=11 reason=adv
+[ 4247.688728] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4247.693093] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4247.696831] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4261.654207] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4261.657394] [  INFO] ble_sensor: connect on
+[ 4261.661524] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4261.765989] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4271.770574] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4280.679833] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=35
+[ 4280.685780] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4280.691566] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4280.694677] [  INFO] ble_supervisor: adapter cycle begin count=12 reason=adv
+[ 4280.697598] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4280.701901] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4280.705605] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+nsh> [K[ 4294.669486] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4294.673202] [  INFO] ble_sensor: connect on
+[ 4294.677551] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4294.705807] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4304.713571] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+nsh> [K[ 4313.696920] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=38
+[ 4313.702947] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4313.708762] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x13 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4313.711923] [  INFO] ble_supervisor: adapter cycle begin count=13 reason=adv
+[ 4313.714885] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4313.719563] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4313.723441] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4327.767599] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4327.771254] [  INFO] ble_sensor: connect on
+[ 4327.775673] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4327.793412] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4327.796860] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4327.799557] [  INFO] sal adv ticket n=18 serving=18
+[ 4327.805758] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ [ 4327.810469] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4327.817380] [  INFO] ble_sensor: [radio] pair window ON: sensors yield, ADV only
+[ 4327.821237] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4327.824326] [  INFO] sal adv ticket n=19 serving=18
+[ 4327.827251] [  INFO] ble_companion: pair window -> adv restart
+[ 4327.829804] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4327.832867] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4327.835594] [  INFO] sal adv ticket n=20 serving=18
+[ 4327.963751] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4327.968380] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4328.020673] [  INFO] ble_companion: adv active
+[ 4328.025976] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 4328.030565] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4328.079908] [  INFO] ble_companion: adv down
+[ 4328.084406] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4328.090281] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4328.241706] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4328.246497] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4328.298784] [  INFO] ble_companion: adv active
+[ 4530.618912] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:70:A6:CC:75:D8:7E, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 4530.623570] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:70:A6:CC:75:D8:7E, state:2
+[ 4530.626302] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 4531.191231] [  INFO] gatt: ccc write h=0x0000 raw=0200 v=2 len=2
+[ 4531.194131] [  INFO] gatt: ccc recompute h=0x0000 0000->0002 (no callback)
+[ 4535.615772] [  INFO] sf32lb52 bth4 conn update ce_len 8-24
+[ 4535.759326] [  INFO] sf32lb52 bth4 conn_upd#19 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=600(6000 ms)
+[ 4551.696371] [  INFO] ble_companion: pair: consent 70:A6:CC:75:D8:7E -> accept ret=0
+[ 4570.709362] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x22
+[ 4570.711993] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=206/3176B acl_out=203/4354B evt_rx=648 fwd_fail=0 conn_upd=19
+[ 4570.716851] [  INFO] gatt: ccc reset h=0x0000 (no connected user)
+[ 4570.978475] [ ERROR] [765][BT]: zblue_on_bond_deleted, not found remote device
+[ 4571.174216] [  INFO] ble_companion: hci_disc role=peripheral reason=0x22 peer=70:A6:CC:75:D8:7E ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 4571.981054] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:70:A6:CC:75:D8:7E, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:34
+[ 4571.984966] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:70:A6:CC:75:D8:7E, state:0
+nsh> [K[ 4785.684272] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4785.687374] [  INFO] sal adv ticket n=21 serving=21
+[ 4785.690575] [  INFO] ble_companion: adv down
+[ 4785.697617] [  INFO] ble_companion: pair window -> adv restart
+[ 4785.700197] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4785.703283] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4785.705903] [  INFO] sal adv ticket n=22 serving=22
+[ 4785.711884] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4785.717789] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4785.868746] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4785.873471] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4785.925698] [  INFO] ble_companion: adv active
+[ 4822.726779] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:6D:94:BA:F3:A2:D1, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 4822.731411] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:6D:94:BA:F3:A2:D1, state:2
+[ 4822.734066] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 4823.520231] [  INFO] sf32lb52 bth4 conn_upd#20 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 4824.090311] [  INFO] sf32lb52 bth4 conn_upd#21 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 4824.421464] [  INFO] gatt: ccc write h=0x0000 raw=0200 v=2 len=2
+[ 4824.424326] [  INFO] gatt: ccc recompute h=0x0000 0000->0002 (no callback)
+[ 4824.570287] [  INFO] sf32lb52 bth4 conn_upd#22 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 4827.723767] [  INFO] sf32lb52 bth4 conn update ce_len 8-24
+[ 4827.891315] [  INFO] sf32lb52 bth4 conn_upd#23 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=600(6000 ms)
+[ 4917.441344] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x13
+[ 4917.444047] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=249/3844B acl_out=246/5193B evt_rx=716 fwd_fail=0 conn_upd=23
+[ 4917.448749] [  INFO] gatt: ccc reset h=0x0000 (no connected user)
+[ 4917.452532] [  INFO] ble_companion: hci_disc role=peripheral reason=0x13 peer=6D:94:BA:F3:A2:D1 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 4917.457180] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:6D:94:BA:F3:A2:D1, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:19
+[ 4917.461264] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:6D:94:BA:F3:A2:D1, state:0
+nsh> [K[ 4945.669516] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4945.672612] [  INFO] sal adv ticket n=23 serving=23
+[ 4945.675773] [  INFO] ble_companion: adv down
+[ 4945.678879] [  INFO] ble_companion: pair window -> adv restart
+[ 4945.681349] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4945.684271] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4945.686858] [  INFO] sal adv ticket n=24 serving=24
+[ 4945.692687] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4945.697476] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4945.850738] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4945.855424] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4945.907760] [  INFO] ble_companion: adv active
+nsh> [K[ 5284.947105] [  INFO] sal adv ticket n=25 serving=25
+[ 5284.951517] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 5284[ 5284.955417] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+nsh> [K[ 5292.247582] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 5292.251286] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 5292.253920] [  INFO] sal adv ticket n=26 serving=26
+[ 5292.260088] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 5292.263933] [ 5292.265695] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 5292.416711] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 5292.421379] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5292.473685] [  INFO] ble_companion: adv active
+nsh> [K[ 5307.390281] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 5307.393256] [  INFO] sal adv ticket n=27 serving=27
+[ 5307.396966] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 5307.399758] [ [ 5307.401651] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5307.410425] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 5307.413775] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 5307.416440] [  INFO] sal adv ticket n=28 serving=27
+[ 5307.452845] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 5307.458439] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 5307.609725] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 5307.614394] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5307.666706] [  INFO] ble_companion: adv active
+[ 3378.581330] [  INFO] ble_sensor: [radio] pair window OFF: cool 4000 ms then sensors reconnect
+[ 3378.589789] [  INFO] ble_companion: bondable_le=0 ret=0
+[ 3378.592686] [  INFO] sal adv ticket n=17 serving=17
+[ 3378.595873] [  INFO] ble_companion: adv down
+[ 3378.598944] [  INFO] ble_companion: pair window -> adv restart
+[ 3378.612678] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3382.589468] [  INFO] ble_sensor: [radio] pair-cool done, sensors may reconnect
+[ 3388.615316] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3390.620834] [  WARN] ble_supervisor: request adapter cycle reason=adv window=2 total=35
+[ 3390.630416] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3390.636179] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=582127 ctx_connected_after=0 why=adapter-cycle
+[ 3390.639179] [  INFO] ble_supervisor: adapter cycle begin count=13 reason=adv
+[ 3390.641995] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3390.646312] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3390.650121] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3404.768716] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3404.772330] [  INFO] ble_sensor: connect on
+[ 3404.776673] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3404.807847] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3414.811550] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3423.632729] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=38
+[ 3423.638548] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3423.644290] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3423.647204] [  INFO] ble_supervisor: adapter cycle begin count=14 reason=adv
+[ 3423.650084] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3423.654440] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3423.658313] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3437.820107] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3437.823600] [  INFO] ble_sensor: connect on
+[ 3437.827906] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3437.859827] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3447.860576] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3456.643802] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=41
+[ 3456.649607] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3456.655362] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3456.658292] [  INFO] ble_supervisor: adapter cycle begin count=15 reason=adv
+[ 3456.661195] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3456.665523] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3456.669285] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3470.865166] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3470.868673] [  INFO] ble_sensor: connect on
+[ 3470.872990] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3470.904831] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3480.912546] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3489.650758] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=44
+[ 3489.656584] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3489.662331] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3489.665259] [  INFO] ble_supervisor: adapter cycle begin count=16 reason=adv
+[ 3489.668143] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3489.672419] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3489.676133] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3503.717880] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3503.721379] [  INFO] ble_sensor: connect on
+[ 3503.725648] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3503.756817] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3513.762529] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3522.672776] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=47
+[ 3522.678671] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3522.684413] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3522.687528] [  INFO] ble_supervisor: adapter cycle begin count=17 reason=adv
+[ 3522.690382] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3522.694691] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3522.698406] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3536.917819] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3536.921415] [  INFO] ble_sensor: connect on
+[ 3536.925725] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3536.957978] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3546.967598] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3555.677331] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=50
+[ 3555.683154] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3555.688853] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3555.691994] [  INFO] ble_supervisor: adapter cycle begin count=18 reason=adv
+[ 3555.694855] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3555.699203] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3555.702832] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3569.872229] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3569.875691] [  INFO] ble_sensor: connect on
+[ 3569.880041] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3569.908146] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3579.914561] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3588.683785] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=53
+[ 3588.689663] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3588.695427] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3588.698369] [  INFO] ble_supervisor: adapter cycle begin count=19 reason=adv
+[ 3588.701258] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3588.705570] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3588.709234] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3603.273683] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3603.276846] [  INFO] ble_sensor: connect on
+[ 3603.280897] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3603.311714] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3613.321531] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3621.694307] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=56
+[ 3621.700135] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3621.705899] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3621.708853] [  INFO] ble_supervisor: adapter cycle begin count=20 reason=adv
+[ 3621.711727] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3621.716156] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3621.719817] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3635.827488] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3635.830876] [  INFO] ble_sensor: connect on
+[ 3635.835363] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3635.863669] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3645.871570] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3654.704727] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=59
+[ 3654.710572] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3654.716346] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3654.719473] [  INFO] ble_supervisor: adapter cycle begin count=21 reason=adv
+[ 3654.722358] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3654.726643] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3654.730361] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3668.821933] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3668.825449] [  INFO] ble_sensor: connect on
+[ 3668.829848] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3668.861767] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3678.864517] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3687.716749] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=62
+[ 3687.722595] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3687.728335] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3687.731258] [  INFO] ble_supervisor: adapter cycle begin count=22 reason=adv
+[ 3687.734166] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3687.738521] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3687.742275] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3701.972190] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3701.975384] [  INFO] ble_sensor: connect on
+[ 3701.979472] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3702.098805] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3712.106587] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3720.724472] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=65
+[ 3720.730283] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3720.735990] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3720.738937] [  INFO] ble_supervisor: adapter cycle begin count=23 reason=adv
+[ 3720.741834] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3720.746175] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3720.749734] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3734.932364] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3734.935895] [  INFO] ble_sensor: connect on
+[ 3734.940280] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3734.971767] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3744.975527] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3753.738801] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=68
+[ 3753.744680] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3753.750422] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3753.753562] [  INFO] ble_supervisor: adapter cycle begin count=24 reason=adv
+[ 3753.756476] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3753.760974] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3753.764797] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3767.877650] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3767.881252] [  INFO] ble_sensor: connect on
+[ 3767.885600] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3767.917050] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3777.919628] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3786.756897] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=71
+[ 3786.762739] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3786.768462] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3786.771405] [  INFO] ble_supervisor: adapter cycle begin count=25 reason=adv
+[ 3786.774264] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3786.778694] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3786.782456] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3800.895034] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3800.898536] [  INFO] ble_sensor: connect on
+[ 3800.902847] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3800.934827] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3810.937612] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3819.767303] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=74
+[ 3819.773193] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3819.778931] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3819.781853] [  INFO] ble_supervisor: adapter cycle begin count=26 reason=adv
+[ 3819.784727] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3819.789195] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3819.792955] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3833.991103] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3833.994606] [  INFO] ble_sensor: connect on
+[ 3833.998943] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3834.027229] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3844.034591] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3852.781752] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=77
+[ 3852.787631] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3852.793372] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3852.796323] [  INFO] ble_supervisor: adapter cycle begin count=27 reason=adv
+[ 3852.799199] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3852.803554] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3852.807368] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3866.957714] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3866.961328] [  INFO] ble_sensor: connect on
+[ 3866.965696] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3866.998078] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3877.005574] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3885.789773] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=80
+[ 3885.795713] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3885.801469] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3885.804413] [  INFO] ble_supervisor: adapter cycle begin count=28 reason=adv
+[ 3885.807349] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3885.811727] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3885.815457] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3900.003369] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3900.006896] [  INFO] ble_sensor: connect on
+[ 3900.011309] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3900.042759] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3910.043599] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3918.797316] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=83
+[ 3918.803103] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3918.808835] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3918.811775] [  INFO] ble_supervisor: adapter cycle begin count=29 reason=adv
+[ 3918.814607] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3918.819126] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3918.822856] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3933.021982] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3933.025520] [  INFO] ble_sensor: connect on
+[ 3933.029883] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3933.058328] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3943.063526] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3951.807777] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=86
+[ 3951.813646] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3951.819400] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3951.822340] [  INFO] ble_supervisor: adapter cycle begin count=30 reason=adv
+[ 3951.825259] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3951.829582] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3951.833343] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3966.018376] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3966.021856] [  INFO] ble_sensor: connect on
+[ 3966.026193] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3966.057812] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3976.065561] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3984.819736] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=89
+[ 3984.825665] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3984.831450] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3984.834385] [  INFO] ble_supervisor: adapter cycle begin count=31 reason=adv
+[ 3984.837315] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3984.841670] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3984.845462] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3998.987326] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3998.990798] [  INFO] ble_sensor: connect on
+[ 3998.995149] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3999.026895] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4009.035577] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4017.836793] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=92
+[ 4017.842678] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4017.848396] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4017.851536] [  INFO] ble_supervisor: adapter cycle begin count=32 reason=adv
+[ 4017.854465] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4017.858784] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4017.862471] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4032.111905] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4032.115416] [  INFO] ble_sensor: connect on
+[ 4032.119787] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4032.151781] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4042.152567] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4050.852840] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=95
+[ 4050.858717] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4050.864469] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4050.867609] [  INFO] ble_supervisor: adapter cycle begin count=33 reason=adv
+[ 4050.870537] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4050.874870] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4050.878635] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4065.059120] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4065.062645] [  INFO] ble_sensor: connect on
+[ 4065.066948] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4065.098940] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4075.102535] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4083.867759] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=98
+[ 4083.873635] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4083.879362] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4083.882315] [  INFO] ble_supervisor: adapter cycle begin count=34 reason=adv
+[ 4083.885228] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4083.889511] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4083.893200] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4097.982450] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4097.985874] [  INFO] ble_sensor: connect on
+[ 4097.990308] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4098.021897] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4108.022523] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4116.873782] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=101
+[ 4116.879457] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4116.885211] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4116.888159] [  INFO] ble_supervisor: adapter cycle begin count=35 reason=adv
+[ 4116.891090] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4116.895353] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4116.899074] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4131.078906] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4131.082416] [  INFO] ble_sensor: connect on
+[ 4131.086726] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4131.117894] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4141.121514] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4149.884760] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=104
+[ 4149.890484] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4149.896232] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4149.899179] [  INFO] ble_supervisor: adapter cycle begin count=36 reason=adv
+[ 4149.902098] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4149.906346] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4149.909934] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4164.164595] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4164.167786] [  INFO] ble_sensor: connect on
+[ 4164.171870] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4164.276915] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4174.284571] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4182.900442] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=107
+[ 4182.906151] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4182.911911] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4182.914844] [  INFO] ble_supervisor: adapter cycle begin count=37 reason=adv
+[ 4182.917765] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4182.922141] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4182.925805] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4197.081701] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4197.085316] [  INFO] ble_sensor: connect on
+[ 4197.089631] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4197.120897] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4207.126716] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4215.913767] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=110
+[ 4215.919543] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4215.925300] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4215.928220] [  INFO] ble_supervisor: adapter cycle begin count=38 reason=adv
+[ 4215.931109] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4215.935653] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4215.939507] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4230.078397] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4230.081916] [  INFO] ble_sensor: connect on
+[ 4230.086231] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4230.117867] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4240.118630] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4248.932851] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=113
+[ 4248.938636] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4248.944369] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4248.947311] [  INFO] ble_supervisor: adapter cycle begin count=39 reason=adv
+[ 4248.950206] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4248.954635] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4248.958469] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4263.112687] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4263.116255] [  INFO] ble_sensor: connect on
+[ 4263.120619] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4263.152075] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4273.158569] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4281.941325] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=116
+[ 4281.947071] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4281.952786] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4281.955730] [  INFO] ble_supervisor: adapter cycle begin count=40 reason=adv
+[ 4281.958596] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4281.962993] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4281.966748] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4296.004624] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4296.008166] [  INFO] ble_sensor: connect on
+[ 4296.012420] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4296.040665] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4306.048581] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4314.948769] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=119
+[ 4314.954585] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4314.960330] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4314.963264] [  INFO] ble_supervisor: adapter cycle begin count=41 reason=adv
+[ 4314.966140] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4314.970585] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4314.974425] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4329.192966] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4329.196516] [  INFO] ble_sensor: connect on
+[ 4329.200898] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4329.233126] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4339.240652] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4347.965849] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=122
+[ 4347.971757] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4347.977552] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4347.980514] [  INFO] ble_supervisor: adapter cycle begin count=42 reason=adv
+[ 4347.983488] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4347.987889] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4347.991669] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4362.159816] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4362.163384] [  INFO] ble_sensor: connect on
+[ 4362.167715] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4362.199925] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4372.200619] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4380.977889] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=125
+[ 4380.983772] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4380.989569] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x05 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4380.992520] [  INFO] ble_supervisor: adapter cycle begin count=43 reason=adv
+[ 4380.995453] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4380.999897] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4381.003681] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4395.122413] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4395.125934] [  INFO] ble_sensor: connect on
+[ 4395.130387] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4395.161944] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4405.163668] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3303.028779] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=299
+[ 3303.034751] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3303.040561] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3303.043540] [  INFO] ble_supervisor: adapter cycle begin count=100 reason=adv
+[ 3303.046524] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3303.051204] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3303.055207] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3317.090301] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3317.093846] [  INFO] ble_sensor: connect on
+[ 3317.098326] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3317.130042] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3327.132565] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3336.044783] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=302
+[ 3336.050765] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3336.056559] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3336.059517] [  INFO] ble_supervisor: adapter cycle begin count=101 reason=adv
+[ 3336.062510] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3336.067165] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3336.071089] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3350.052617] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3350.056244] [  INFO] ble_sensor: connect on
+[ 3350.060677] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3350.092884] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3360.092567] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3369.053715] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=305
+[ 3369.059700] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3369.065545] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3369.068541] [  INFO] ble_supervisor: adapter cycle begin count=102 reason=adv
+[ 3369.071563] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3369.076207] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3369.080224] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3383.010187] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3383.013812] [  INFO] ble_sensor: connect on
+[ 3383.018265] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3383.049970] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3393.057553] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3402.063311] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=308
+[ 3402.069273] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3402.075061] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3402.078033] [  INFO] ble_supervisor: adapter cycle begin count=103 reason=adv
+[ 3402.080973] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3402.085513] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3402.089474] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3416.122705] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3416.126362] [  INFO] ble_sensor: connect on
+[ 3416.130735] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3416.159141] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3426.167629] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3435.074788] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=311
+[ 3435.080745] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3435.086554] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3435.089532] [  INFO] ble_supervisor: adapter cycle begin count=104 reason=adv
+[ 3435.092501] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3435.097102] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3435.101066] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3449.127385] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3449.130898] [  INFO] ble_sensor: connect on
+[ 3449.135321] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3449.167032] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3459.173576] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3468.083766] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=314
+[ 3468.089735] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3468.095548] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3468.098506] [  INFO] ble_supervisor: adapter cycle begin count=105 reason=adv
+[ 3468.101513] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3468.106065] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3468.109950] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3482.140926] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3482.144533] [  INFO] ble_sensor: connect on
+[ 3482.148961] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3482.180875] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3492.183595] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3501.093784] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=317
+[ 3501.099708] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3501.105522] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3501.108493] [  INFO] ble_supervisor: adapter cycle begin count=106 reason=adv
+[ 3501.111471] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3501.115963] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3501.119885] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3515.144313] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3515.147888] [  INFO] ble_sensor: connect on
+[ 3515.152383] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3515.183959] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3525.193558] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3534.111773] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=320
+[ 3534.117769] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3534.123590] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3534.126560] [  INFO] ble_supervisor: adapter cycle begin count=107 reason=adv
+[ 3534.129551] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3534.134226] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3534.138221] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3548.154236] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3548.157771] [  INFO] ble_sensor: connect on
+[ 3548.162274] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3548.193855] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3558.200548] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3567.120301] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=323
+[ 3567.126286] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3567.132137] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3567.135091] [  INFO] ble_supervisor: adapter cycle begin count=108 reason=adv
+[ 3567.138108] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3567.142597] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3567.146468] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3581.161070] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3581.164621] [  INFO] ble_sensor: connect on
+[ 3581.169073] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3581.197619] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3591.204553] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3600.128301] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=326
+[ 3600.134336] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3600.140166] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3600.143102] [  INFO] ble_supervisor: adapter cycle begin count=109 reason=adv
+[ 3600.146075] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3600.150530] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3600.154419] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3614.563779] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3614.567337] [  INFO] ble_sensor: connect on
+[ 3614.571714] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3614.600277] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3624.606569] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3633.141721] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=329
+[ 3633.147760] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3633.153546] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3633.156501] [  INFO] ble_supervisor: adapter cycle begin count=110 reason=adv
+[ 3633.159540] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3633.164161] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3633.168072] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3647.162295] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3647.165828] [  INFO] ble_sensor: connect on
+[ 3647.170258] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3647.201887] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3657.211620] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3666.151302] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=332
+[ 3666.157299] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3666.163140] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3666.166087] [  INFO] ble_supervisor: adapter cycle begin count=111 reason=adv
+[ 3666.169095] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3666.173526] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3666.177400] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3680.322981] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3680.326255] [  INFO] ble_sensor: connect on
+[ 3680.330309] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3680.438743] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3690.438539] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3699.159803] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=335
+[ 3699.165792] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3699.171581] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3699.174534] [  INFO] ble_supervisor: adapter cycle begin count=112 reason=adv
+[ 3699.177530] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3699.182072] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3699.185876] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3713.241228] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3713.244786] [  INFO] ble_sensor: connect on
+[ 3713.249191] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3713.281134] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3723.289605] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3732.170318] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=338
+[ 3732.176258] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3732.182097] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3732.185089] [  INFO] ble_supervisor: adapter cycle begin count=113 reason=adv
+[ 3732.188039] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3732.192724] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3732.196793] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3746.195252] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3746.198757] [  INFO] ble_sensor: connect on
+[ 3746.203228] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3746.231652] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3756.241601] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3765.193772] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=341
+[ 3765.199788] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3765.205635] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3765.208594] [  INFO] ble_supervisor: adapter cycle begin count=114 reason=adv
+[ 3765.211563] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3765.216206] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3765.220353] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3779.273656] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3779.277295] [  INFO] ble_sensor: connect on
+[ 3779.281685] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3779.313969] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3789.318634] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3798.203748] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=344
+[ 3798.209734] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3798.215578] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3798.218575] [  INFO] ble_supervisor: adapter cycle begin count=115 reason=adv
+[ 3798.221613] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3798.226229] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3798.230201] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3812.332477] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3812.336141] [  INFO] ble_sensor: connect on
+[ 3812.340664] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3812.372840] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3822.374627] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3831.224836] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=347
+[ 3831.230841] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3831.236649] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3831.239599] [  INFO] ble_supervisor: adapter cycle begin count=116 reason=adv
+[ 3831.242630] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3831.247285] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3831.251308] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3845.266572] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3845.270170] [  INFO] ble_sensor: connect on
+[ 3845.274568] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3845.305863] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3855.315569] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3864.231314] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=350
+[ 3864.237274] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3864.243105] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3864.246067] [  INFO] ble_supervisor: adapter cycle begin count=117 reason=adv
+[ 3864.248967] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3864.253506] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3864.257475] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3878.277391] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3878.280934] [  INFO] ble_sensor: connect on
+[ 3878.285391] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3878.313775] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3888.313604] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3897.236311] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=353
+[ 3897.242265] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3897.248060] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3897.250987] [  INFO] ble_supervisor: adapter cycle begin count=118 reason=adv
+[ 3897.253940] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3897.258564] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3897.262561] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3911.309599] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3911.313272] [  INFO] ble_sensor: connect on
+[ 3911.317804] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3911.346394] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3921.352601] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3930.247810] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=356
+[ 3930.253757] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3930.259555] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3930.262523] [  INFO] ble_supervisor: adapter cycle begin count=119 reason=adv
+[ 3930.265477] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3930.269994] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3930.273924] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3944.318908] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3944.322444] [  INFO] ble_sensor: connect on
+[ 3944.326917] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3944.358930] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3954.365569] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3963.264772] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=359
+[ 3963.270716] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3963.276540] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3963.279517] [  INFO] ble_supervisor: adapter cycle begin count=120 reason=adv
+[ 3963.282543] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3963.287169] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3963.291066] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3977.349308] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3977.352940] [  INFO] ble_sensor: connect on
+[ 3977.357387] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3977.388823] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3987.394577] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 3996.277760] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=362
+[ 3996.283790] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 3996.289642] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3996.292628] [  INFO] ble_supervisor: adapter cycle begin count=121 reason=adv
+[ 3996.295627] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3996.300221] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3996.304325] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4010.358799] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4010.362365] [  INFO] ble_sensor: connect on
+[ 4010.366759] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4010.398907] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4020.400501] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4029.292785] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=365
+[ 4029.298757] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4029.304607] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4029.307578] [  INFO] ble_supervisor: adapter cycle begin count=122 reason=adv
+[ 4029.310566] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4029.315085] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4029.318919] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4043.387299] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4043.390778] [  INFO] ble_sensor: connect on
+[ 4043.395180] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4043.427066] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4053.435592] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4062.298802] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=368
+[ 4062.304723] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4062.310559] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4062.313523] [  INFO] ble_supervisor: adapter cycle begin count=123 reason=adv
+[ 4062.316486] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4062.320960] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4062.324792] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4076.298140] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4076.301747] [  INFO] ble_sensor: connect on
+[ 4076.306261] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4076.337854] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4086.346609] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4095.312296] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=371
+[ 4095.318294] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4095.324125] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4095.327096] [  INFO] ble_supervisor: adapter cycle begin count=124 reason=adv
+[ 4095.330076] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4095.334558] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4095.338408] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4109.311095] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4109.314647] [  INFO] ble_sensor: connect on
+[ 4109.319099] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4109.347696] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4119.347541] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4128.324280] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=374
+[ 4128.330252] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4128.336059] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4128.339028] [  INFO] ble_supervisor: adapter cycle begin count=125 reason=adv
+[ 4128.341994] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4128.346393] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4128.350302] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4142.376097] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4142.379365] [  INFO] ble_sensor: connect on
+[ 4142.383504] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4142.507163] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4152.515615] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4161.339828] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=377
+[ 4161.345832] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4161.351637] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4161.354595] [  INFO] ble_supervisor: adapter cycle begin count=126 reason=adv
+[ 4161.357570] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4161.362083] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4161.365864] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4175.401159] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4175.404727] [  INFO] ble_sensor: connect on
+[ 4175.409191] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4175.440967] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4185.449591] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4194.356803] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=380
+[ 4194.362768] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4194.368592] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4194.371531] [  INFO] ble_supervisor: adapter cycle begin count=127 reason=adv
+[ 4194.374518] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4194.379241] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4194.383204] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4208.434441] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4208.438077] [  INFO] ble_sensor: connect on
+[ 4208.442461] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4208.473905] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4218.481583] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4227.365334] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=383
+[ 4227.371332] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4227.377147] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4227.380125] [  INFO] ble_supervisor: adapter cycle begin count=128 reason=adv
+[ 4227.383138] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4227.387687] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4227.391713] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4241.481554] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4241.485205] [  INFO] ble_sensor: connect on
+[ 4241.489670] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4241.518043] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4251.525556] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4260.373295] [  WARN] ble_supervisor: request adapter cycle reason=adv window=3 total=386
+[ 4260.379290] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=0 ccc=0
+[ 4260.385120] [  INFO] ble_companion: gatts_disc 00:00:00:00:00:00 reason=0x00 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 4260.388070] [  INFO] ble_supervisor: adapter cycle begin count=129 reason=adv
+[ 4260.391050] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4260.395621] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4260.399628] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 4274.411382] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 4274.414946] [  INFO] ble_sensor: connect on
+[ 4274.419377] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 4274.447658] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+[ 4284.452594] [  INFO] ble_companion: adv off (unpaired, no window; ctl pair open 恢复广播)
+nsh> [K[ 4289.705442] [  INFO] ble_sensor: [radio] pair window ON: sensors yield, ADV only
+[ 4289.710971] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4289.713274] [  INFO] ble_companion: pair window -> adv restart
+[ 4289.715674] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4289.718752] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4289.721421] [  INFO] sal adv ticket n=0 serving=0
+[ 4289.727375] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4289.732415] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4289.884639] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4289.889388] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4289.941876] [  INFO] ble_companion: adv active
+nsh> [K[ 4406.249156] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4406.252159] [  INFO] sal adv ticket n=1 serving=1
+[ 4406.255799] [  INFO] sf32lb52 bth4 adv_enable=0
+[[ 4406.259372] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4406.265866] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4406.269303] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4406.271947] [  INFO] sal adv ticket n=2 serving=1
+[ 4406.311938] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4406.317431] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4406.468730] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4406.473358] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4406.525618] [  INFO] ble_companion: adv active
+[ 4429.504747] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:70:A6:CC:75:D8:7E, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 4429.509348] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:70:A6:CC:75:D8:7E, state:2
+[ 4429.511956] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 4430.276823] [  INFO] ble_companion: pair: consent 70:A6:CC:75:D8:7E -> accept ret=0
+[ 4430.754302] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x05
+[ 4430.757050] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=10/234B acl_out=12/284B evt_rx=2629 fwd_fail=0 conn_upd=0
+[ 4431.014681] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 4431.269963] [  INFO] ble_companion: hci_disc role=peripheral reason=0x05 peer=70:A6:CC:75:D8:7E ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 4432.230969] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:70:A6:CC:75:D8:7E, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:5
+[ 4432.234952] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:70:A6:CC:75:D8:7E, state:0
+nsh> [K[ 3300.347499] [  INFO] ble_sensor: [radio] pair window ON: sensors yield, ADV only
+[ 3300.353233] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3300.356188] [  INFO] sal adv ticket n=9 serving=9
+[ 3300.359894] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 3300.362777] [[ 3300.364665] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3300.373523] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3300.376992] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3300.379721] [  INFO] sal adv ticket n=10 serving=9
+[ 3300.416071] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3300.421449] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3300.572726] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3300.577355] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3300.629654] [  INFO] ble_companion: adv active
+[ 3315.958603] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:4B:4D:70:C1:47:A6, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3315.962741] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:4B:4D:70:C1:47:A6, state:2
+[ 3315.965349] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3315.969051] [  INFO] ble_companion: phone connected 4B:4D:70:C1:47:A6
+[ 3315.971544] [  INFO] sal adv ticket n=11 serving=11
+[ 3316.424210] [  INFO] sf32lb52 bth4 conn_upd#4 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3317.055190] [  INFO] sf32lb52 bth4 conn_upd#5 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3317.594288] [  INFO] sf32lb52 bth4 conn_upd#6 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3338.811268] [  WARN] ble_companion: link stale 20017 ms: no HCI from controller (pkts=343) — force disconnect + re-advertise
+[ 3338.815374] [  INFO] [629][gatts]: GATTS-DISCONNECT-REQUEST addr:4B:4D:70:C1:47:A6
+[ 3338.819552] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=244 ccc=0
+[ 3338.826253] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3338.832836] [  [ 3338.834235] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x16
+[ 3338.838322] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=76/1238B acl_out=82/1862B evt_rx=186 fwd_fail=0 conn_upd=6
+[ 3338.890966] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3339.348402] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3339.651897] [  INFO] ble_companion: hci_disc role=peripheral reason=0x16 peer=4B:4D:70:C1:47:A6 ctx_connected=0 ccc=0 mtu=0 adv_active=0 adv_restart=1 hold=0 fs_busy=0
+[ 3340.214266] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:4B:4D:70:C1:47:A6, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:22
+[ 3340.218141] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:4B:4D:70:C1:47:A6, state:0
+[ 3340.220887] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=244 ccc=0
+[ 3340.224396] [  INFO] ble_companion: phone disconnected 4B:4D:70:C1:47:A6 reason=0x16
+[ 3340.227122] [  INFO] ble_companion: gatts_disc 4B:4D:70:C1:47:A6 reason=0x16 hci_first_ms=572 ctx_connected_after=0 why=gatts
+[ 3340.230481] [  WARN] ble_companion: adv start failed status=2 id=0
+[ 3340.235825] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3340.241553] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3340.392758] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3340.397383] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3344.831321] [  WARN] ble_supervisor: request adapter cycle reason=adv window=2 total=2
+[ 3344.837033] [  INFO] ble_companion: fs_disc state=0 seq=0 sent=0 done=0 fail=0 credit_to=0 credit_lost=0 inflight=0 gap=-1ms mtu=244 ccc=0
+[ 3344.842886] [  INFO] ble_companion: gatts_disc 4B:4D:70:C1:47:A6 reason=0x16 hci_first_ms=0 ctx_connected_after=0 why=adapter-cycle
+[ 3344.846351] [  INFO] ble_supervisor: adapter cycle begin count=1 reason=adv
+[ 3344.849275] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3344.853789] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3344.857925] [ ERROR] [735][BT]: zblue_conn_disconnect, conn null
+[ 3359.068136] [  INFO] ble_sensor: [radio] phone-first ADV 15000 ms (then steady ADV/scan)
+[ 3359.071652] [  INFO] ble_sensor: connect on
+[ 3359.076108] [  INFO] ble_supervisor: adapter cycle recovered, cooldown=30000 ms
+[ 3359.081248] [  INFO] ble_sensor: [radio] pair window ON: sensors yield, ADV only
+[ 3359.259674] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3359.263095] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3359.265771] [  INFO] sal adv ticket n=13 serving=13
+[ 3359.271713] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3359.277543] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3359.428726] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3359.433445] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3359.485693] [  INFO] ble_companion: adv active
+[ 3474.307395] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 3474.320645] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3474.324700] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:2
+[ 3474.327322] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3474.786224] [  INFO] sf32lb52 bth4 conn_upd#7 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3475.415202] [  INFO] sf32lb52 bth4 conn_upd#8 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3475.925280] [  INFO] sf32lb52 bth4 conn_upd#9 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3507.412583] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x13
+[ 3507.414895] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=118/1892B acl_out=125/2702B evt_rx=276 fwd_fail=0 conn_upd=9
+[ 3507.749285] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 1
+[ 3507.752181] [ DEBUG] [591][BT]: zblue_on_security_changed, err: 9, remove old key
+[ 3507.938051] [ DEBUG] [775][BT]: zblue_on_bond_deleted
+[ 3507.940575] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3508.129408] [ DEBUG] [518][BT]: zblue_on_disconnected
+[ 3508.132149] [  INFO] ble_companion: hci_disc role=peripheral reason=0x13 peer=65:5B:6A:B4:7D:58 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 3508.613831] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:19
+[ 3508.618043] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:0
+[ 3508.620720] [ DEBUG] [353][adapter-stm]: Process, State=BleOn, Event=BREDR_ACL_ALL_DISCONNECTED
+nsh> [K[ 3583.093311] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3583.096448] [  INFO] sal adv ticket n=14 serving=14
+[ 3583.099686] [  INFO] ble_companion: adv down
+[ 3583.102928] [  INFO] ble_companion: pair window -> adv restart
+[ 3583.105476] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3583.108468] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3583.111104] [  INFO] sal adv ticket n=15 serving=15
+[ 3583.117054] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3583.127094] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3583.282704] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3583.291640] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3583.300284] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 3583.312891] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3583.317161] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:2
+[ 3583.319746] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3583.341755] [  INFO] ble_companion: adv active
+[ 3583.771268] [  INFO] sf32lb52 bth4 conn_upd#10 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3584.401201] [  INFO] sf32lb52 bth4 conn_upd#11 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3584.880331] [  INFO] sf32lb52 bth4 conn_upd#12 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3612.153560] [  INFO] ble_companion: pair: consent 65:5B:6A:B4:7D:58 -> accept ret=0
+[ 3612.159206] [ DEBUG] [1589][BT]: zblue_le_smp_reply, accept
+[ 3642.126254] [ ERROR] <err> SMP Timeout (flags:0x0001a228 allowed_cmds:0x00002020)
+[ 3642.328387] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 1
+[ 3642.331316] [ DEBUG] [591][BT]: zblue_on_security_changed, err: 9, remove old key
+[ 3642.748676] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x16
+[ 3642.751234] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=163/2662B acl_out=172/3680B evt_rx=343 fwd_fail=0 conn_upd=12
+[ 3642.892970] [ DEBUG] [775][BT]: zblue_on_bond_deleted
+[ 3642.895565] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3642.898888] [ DEBUG] [754][BT]: zblue_on_pairing_failed
+[ 3642.902351] [ DEBUG] [518][BT]: zblue_on_disconnected
+[ 3642.905217] [  INFO] ble_companion: hci_disc role=peripheral reason=0x16 peer=65:5B:6A:B4:7D:58 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 3643.313497] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:22
+[ 3643.317633] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:0
+[ 3643.320349] [ DEBUG] [353][adapter-stm]: Process, State=BleOn, Event=BREDR_ACL_ALL_DISCONNECTED
+nsh> [K[ 3727.311785] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3727.314964] [  INFO] sal adv ticket n=16 serving=16
+[ 3727.318235] [  INFO] ble_companion: adv down
+[ 3727.321541] [  INFO] ble_companion: pair window -> adv restart
+[ 3727.324159] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3727.327184] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3727.329851] [  INFO] sal adv ticket n=17 serving=17
+[ 3727.335758] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3727.346182] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3727.500720] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3727.509753] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3727.559675] [  INFO] ble_companion: adv active
+[ 3731.398909] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 3731.411794] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3731.416101] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:2
+[ 3731.418690] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3731.879244] [  INFO] sf32lb52 bth4 conn_upd#13 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3732.538289] [  INFO] sf32lb52 bth4 conn_upd#14 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3733.018281] [  INFO] sf32lb52 bth4 conn_upd#15 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3764.505601] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x13
+[ 3764.507898] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=205/3316B acl_out=215/4520B evt_rx=405 fwd_fail=0 conn_upd=15
+[ 3764.705190] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 1
+[ 3764.708126] [ DEBUG] [591][BT]: zblue_on_security_changed, err: 9, remove old key
+[ 3764.781452] [ DEBUG] [775][BT]: zblue_on_bond_deleted
+[ 3764.783954] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3764.977509] [ DEBUG] [518][BT]: zblue_on_disconnected
+[ 3764.980264] [  INFO] ble_companion: hci_disc role=peripheral reason=0x13 peer=65:5B:6A:B4:7D:58 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 3765.388696] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:19
+[ 3765.392865] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:0
+[ 3765.395638] [ DEBUG] [353][adapter-stm]: Process, State=BleOn, Event=BREDR_ACL_ALL_DISCONNECTED
+nsh> [K[ 3834.074956] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3834.078162] [  INFO] sal adv ticket n=18 serving=18
+[ 3834.081402] [  INFO] ble_companion: adv down
+[ 3834.084638] [  INFO] ble_companion: pair window -> adv restart
+[ 3834.087203] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3834.090230] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3834.092883] [  INFO] sal adv ticket n=19 serving=19
+[ 3834.098788] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3834.109128] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3834.264711] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3834.273788] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3834.323714] [  INFO] ble_companion: adv active
+[ 3838.193867] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 3838.206586] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3838.210865] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:2
+[ 3838.213487] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3838.676207] [  INFO] sf32lb52 bth4 conn_upd#16 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3839.305188] [  INFO] sf32lb52 bth4 conn_upd#17 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3839.785297] [  INFO] sf32lb52 bth4 conn_upd#18 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3871.303613] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x13
+[ 3871.305911] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=247/3970B acl_out=258/5360B evt_rx=467 fwd_fail=0 conn_upd=18
+[ 3871.509401] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 1
+[ 3871.512383] [ DEBUG] [591][BT]: zblue_on_security_changed, err: 9, remove old key
+[ 3871.578403] [ DEBUG] [775][BT]: zblue_on_bond_deleted
+[ 3871.580953] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3871.778681] [ DEBUG] [518][BT]: zblue_on_disconnected
+[ 3871.781393] [  INFO] ble_companion: hci_disc role=peripheral reason=0x13 peer=65:5B:6A:B4:7D:58 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 3872.188891] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:19
+[ 3872.193087] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:0
+[ 3872.195802] [ DEBUG] [353][adapter-stm]: Process, State=BleOn, Event=BREDR_ACL_ALL_DISCONNECTED
+nsh> [K[ 3912.255054] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 3912.258174] [  INFO] sal adv ticket n=20 serving=20
+[ 3912.261452] [  INFO] ble_companion: adv down
+[ 3912.264764] [  INFO] ble_companion: pair window -> adv restart
+[ 3912.267357] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 3912.270348] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 3912.273038] [  INFO] sal adv ticket n=21 serving=21
+[ 3912.278947] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 3912.289067] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 3912.444737] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 3912.453656] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 3912.503737] [  INFO] ble_companion: adv active
+[ 3916.553950] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 3916.566720] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 3916.571044] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:2
+[ 3916.573643] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 3917.030209] [  INFO] sf32lb52 bth4 conn_upd#19 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 3917.661186] [  INFO] sf32lb52 bth4 conn_upd#20 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 3918.140272] [  INFO] sf32lb52 bth4 conn_upd#21 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 3926.749904] [  INFO] ble_companion: pair: consent 65:5B:6A:B4:7D:58 -> accept ret=0
+[ 3926.755622] [ DEBUG] [1589][BT]: zblue_le_smp_reply, accept
+[ 3956.728203] [ ERROR] <err> SMP Timeout (flags:0x0001a228 allowed_cmds:0x00002020)
+[ 3956.923101] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 1
+[ 3956.925964] [ DEBUG] [591][BT]: zblue_on_security_changed, err: 9, remove old key
+[ 3957.418659] [  INFO] sf32lb52 bth4 disconn hdl=0x0001 status=00 reason=0x16
+[ 3957.421175] [  INFO] sf32lb52 bth4 sess hdl=0x0000 conn#0 dur=0 ms acl_in=292/4740B acl_out=305/6338B evt_rx=534 fwd_fail=0 conn_upd=21
+[ 3957.519523] [ DEBUG] [775][BT]: zblue_on_bond_deleted
+[ 3957.522129] [ ERROR] [780][BT]: zblue_on_bond_deleted, not found remote device
+[ 3957.525537] [ DEBUG] [754][BT]: zblue_on_pairing_failed
+[ 3957.529103] [ DEBUG] [518][BT]: zblue_on_disconnected
+[ 3957.531864] [  INFO] ble_companion: hci_disc role=peripheral reason=0x16 peer=65:5B:6A:B4:7D:58 ctx_connected=0 ccc=0 mtu=0 adv_active=1 adv_restart=0 hold=0 fs_busy=0
+[ 3958.017253] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:65:5B:6A:B4:7D:58, link:0, state:CONNECTION_STATE_DISCONNECTED, status:0, reason:22
+[ 3958.021419] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:65:5B:6A:B4:7D:58, state:0
+[ 3958.024140] [ DEBUG] [353][adapter-stm]: Process, State=BleOn, Event=BREDR_ACL_ALL_DISCONNECTED
+nsh> [K[ 4075.047298] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 4075.050371] [  INFO] sal adv ticket n=22 serving=22
+[ 4075.053664] [  INFO] ble_companion: adv down
+[ 4075.056917] [  INFO] ble_companion: pair window -> adv restart
+[ 4075.059493] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 4075.062472] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4075.065107] [  INFO] sal adv ticket n=23 serving=23
+[ 4075.070991] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4075.081138] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4075.236742] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4075.245617] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4075.295731] [  INFO] ble_companion: adv active
+[ 4079.160905] [ DEBUG] [404][BT]: zblue_on_connected, err:0
+[ 4079.173647] [  INFO] [1117][adapter-svc]: ACL connection state changed, addr:69:9C:7A:9E:56:45, link:0, state:CONNECTION_STATE_CONNECTED, status:0, reason:0
+[ 4079.178139] [  INFO] [311][gatts]: GATTS-CONNECTION-STATE-EVENT from:69:9C:7A:9E:56:45, state:2
+[ 4079.180735] [  WARN] [1154][BT]: interface [bt_sal_gatt_server_get_database_hash] not supported
+[ 4079.630209] [  INFO] sf32lb52 bth4 conn_upd#22 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 4080.289274] [  INFO] sf32lb52 bth4 conn_upd#23 st=00 hdl=0x0001 itv=24(30.00 ms) lat=0 to=500(5000 ms)
+[ 4080.769281] [  INFO] sf32lb52 bth4 conn_upd#24 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+[ 4089.864440] [  INFO] ble_companion: pair: consent 69:9C:7A:9E:56:45 -> accept ret=0
+[ 4089.870109] [ DEBUG] [1589][BT]: zblue_le_smp_reply, accept
+[ 4096.762479] [  INFO] sf32lb52 bth4 encrypt st=00 hdl=0001 en=01
+[ 4096.765145] [  INFO] [232][h4]: evt Encryption Change status=0x00 handle=1 en=1
+[ 4097.387517] [ DEBUG] [574][BT]: zblue_on_security_changed, level: 4
+[ 4097.390562] [  INFO] ble_companion: le secure lvl=4 hdl=0x0001 type=1 role=1
+[ 4097.406615] [  INFO] sf32lb52 bth4 conn update ce_len 8-24
+[ 4097.568180] [  INFO][ 4097.570175] [  INFO] sf32lb52 bth4 conn_upd#25 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=600(6000 ms)
+[ 4097.655710] [ DEBUG] [745][BT]: zblue_on_pairing_complete bonding_flag: true
+[ 4098.126275] [  INFO] gatt: ccc write h=0x0000 raw=0200 v=2 len=2
+[ 4098.285235] [  INFO] gatt: ccc recompute h=0x0000 0000->0002 (no callback)
+[ 4099.778804] [  INFO] ble_companion: phone RPA cached after secure identity check
+[ 4099.812460] [  INFO] ble_sensor: [radio] pair window OFF: cool 4000 ms then sensors reconnect
+[ 4099.820264] [  INFO] ble_companion: bondable_le=0 ret=0
+[ 4099.823207] [  INFO] sal adv ticket n=24 serving=24
+[ 4099.826423] [  INFO] ble_companion: adv down
+[ 4099.829658] [  INFO] ble_companion: pair window -> adv restart
+[ 4099.842287] [  INFO] ble_companion: adv connectable unnamed (paired; 200 ms)
+[ 4099.845618] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 4099.848355] [  INFO] sal adv ticket n=25 serving=25
+[ 4099.854374] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 4099.864062] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 4100.019768] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 4100.028655] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 4100.078755] [  INFO] ble_companion: adv active
+[ 4103.818486] [  INFO] ble_sensor: [radio] pair-cool done, sensors may reconnect
+[ 4148.568220] [  INFO] sf32lb52 bth4 conn_upd#26 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 4148.943416] [  INFO] gatt: ccc write h=0x0000 raw=0200 v=2 len=2
+[ 4148.992452] [  INFO] sf32lb52 bth4 conn_upd#27 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=600(6000 ms)
+nsh> [K[ 5295.406676] [  INFO] ble_sensor: [radio] pair window ON: sensors yield, ADV only
+[ 5295.412360] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 5295.415264] [  INFO] sal adv ticket n=26 serving=26
+[ 5295.418993] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 5295.428891] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5295.434234] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 5295.437670] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 5295.440390] [  INFO] sal adv ticket n=27 serving=26
+[ 5295.478076] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 5295.488690] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 5295.643711] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 5295.652619] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5295.702678] [  INFO] ble_companion: adv active
+[ 5298.953282] [  INFO] sf32lb52 bth4 conn_upd#28 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)
+nsh> [K[ 5509.307618] [  INFO] ble_companion: bondable_le=1 ret=0
+[ 5509.310652] [  INFO] sal adv ticket n=28 serving=28
+[ 5509.314496] [  INFO] sf32lb52 bth4 adv_enable=0
+[ 5509.323464] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5509.329189] [  INFO] ble_companion: adv discoverable (pair window; 200 ms)
+[ 5509.332751] [  INFO] adver: convert adv_type=5 own=0 interval=320 options=0x00000207
+[ 5509.335501] [  INFO] sal adv ticket n=29 serving=28
+[ 5509.373141] [  INFO] sf32lb52 bth4 adv_param itv=320/320 type=0x00 own=0x00 peer_type=0x00 peer=00:00:00:00:00:00 ch=0x07 fp=0x00
+[ 5509.383659] [  INFO] sf32lb52 bth4 adv_cc op=0x2006 status=0x00
+[ 5509.538725] [  INFO] sf32lb52 bth4 adv_enable=1
+[ 5509.547593] [  INFO] sf32lb52 bth4 adv_cc op=0x200a status=0x00
+[ 5509.597762] [  INFO] ble_companion: adv active
+[ 5548.102183] [  INFO] sf32lb52 bth4 conn_upd#29 st=00 hdl=0x0001 itv=6(7.50 ms) lat=0 to=500(5000 ms)
+[ 5548.522220] [  INFO] sf32lb52 bth4 conn_upd#30 st=00 hdl=0x0001 itv=12(15.00 ms) lat=0 to=500(5000 ms)

@@ -1,0 +1,461 @@
+20261124-005100.413 [CRASH] FlutterError: A RenderFlex overflowed by 192 pixels on the bottom.
+20261124-010844.165 [CRASH] FlutterError: A RenderFlex overflowed by 192 pixels on the bottom.
+20261124-012135.605 [CRASH] FlutterError: A RenderFlex overflowed by 192 pixels on the bottom.
+20261124-012904.761 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-012904.849 [I] main: services ready, agreed=true
+20261124-012925.387 [CRASH] FlutterError: A RenderFlex overflowed by 192 pixels on the bottom.
+20261124-013253.455 [CRASH] Zone: FlutterBluePlusException | turnOn | fbp-code: 1 | Timed out after 60s
+20261124-015743.160 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-015743.209 [I] main: services ready, agreed=true
+20261124-015921.640 [CRASH] FlutterError: A RenderFlex overflowed by 192 pixels on the bottom.
+20261124-022421.796 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-022421.869 [I] main: services ready, agreed=true
+20261124-053351.588 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-053351.660 [I] main: services ready, agreed=true
+20261124-053536.879 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-053536.953 [I] main: services ready, agreed=true
+20261124-053735.166 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-053735.242 [I] main: services ready, agreed=true
+20261124-092506.761 [I] AppLog: init dir=/data/user/0/com.sifli.ble_debugger/files/logs keepDays=7
+20261124-092506.823 [I] LEA: bridge initialized
+20261124-092506.903 [I] main: services ready, agreed=true
+20261124-092528.806 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-092528.811 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-092530.982 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-092548.944 [I] LEA: rx op=bond addr=FC:65:08:49:1B:58
+20261124-092548.949 [I] LEA: bond pre state=bonding
+20261124-092548.953 [I] LEA: createBond start (timeout=90s, confirm the pairing dialog on the phone)
+20261124-092552.588 [I] LEA: createBond failed: FlutterBluePlusException | createBond | fbp-code: 6 | Device is disconnected bondState=bonding
+20261124-092552.629 [I] LEA: op=bond error: FlutterBluePlusException | createBond | fbp-code: 6 | Device is disconnected
+20261124-092552.632 [E] LEA: op=bond error
+
+20261124-092808.100 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-092808.101 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-092809.157 [I] LEA: rx op=bond addr=FC:65:08:49:1B:58
+20261124-092810.092 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-092810.097 [I] LEA: bond pre state=bonding
+20261124-092810.098 [I] LEA: createBond start (timeout=90s, confirm the pairing dialog on the phone)
+20261124-092838.949 [I] LEA: createBond failed: FlutterBluePlusException | createBond | fbp-code: 525584810 | Failed to create bond. BmBondStateEnum.none bondState=none
+20261124-092838.950 [I] LEA: op=bond error: FlutterBluePlusException | createBond | fbp-code: 525584810 | Failed to create bond. BmBondStateEnum.none
+20261124-092838.951 [E] LEA: op=bond error
+#0      BluetoothDevice.createBond (package:flutter_blue_plus/src/bluetooth_device.dart:575:11)
+<asynchronous suspension>
+#1      LeaTestBridge._bond (package:sifli_companion/ble/lea_test_bridge.dart:184:7)
+<asynchronous suspension>
+#2      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-092913.131 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-092913.131 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-092959.493 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-093225.769 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-093225.769 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-093227.858 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-093412.838 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-093412.838 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-093414.897 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-093531.312 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-093531.313 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-093533.510 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-093814.267 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-093814.267 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-093816.274 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-093917.417 [I] LEA: rx op=status addr=FC:65:08:49:1B:58
+20261124-093917.421 [I] LEA: status device=FC:65:08:49:1B:58 connected=true mtu=247 bond=bonded enc=assumed(bonded) cp=false sinkAse=false notify=false ase=n/a queued=0 busy=true managerConnections=FC:65:08:49:1B:58
+20261124-093924.939 [I] LEA: rx op=discover addr=FC:65:08:49:1B:58
+20261124-093924.949 [I] LEA: discover: gatt cache cleared
+20261124-093925.634 [I] LEA: discover ok services=5
+20261124-093925.636 [I] LEA: service 1850 chars=[2bc9,2bca,2bcb,2bcc,2bcd,2bce]
+20261124-093925.639 [I] LEA: service 1800 chars=[2a00,2a01,2aa6,2a04]
+20261124-093925.640 [I] LEA: service 1801 chars=[2a05]
+20261124-093925.641 [I] LEA: service ff10 chars=[ff11,ff12,ff13,ff14,ff15,ff16,ff17,ff19,ff1a]
+20261124-093925.643 [I] LEA: service 184e (ASCS) chars=[2bc6,2bc4,2bc5]
+20261124-093925.645 [I] LEA: discover: CP 0x2BC6 ready
+20261124-093925.645 [I] LEA: discover: Sink ASE 0x2BC4 ready
+20261124-093928.009 [I] LEA: rx op=read_ase addr=FC:65:08:49:1B:58
+20261124-093928.019 [I] LEA: op=read_ase error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.readCharacteristic(IBluetoothGatt.java:1198)
+	at android.bluetooth.BluetoothGatt.readCharacteristic(BluetoothGatt.java:1600)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:887)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-093928.023 [E] LEA: op=read_ase error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.readCharacteristic (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:247:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.read (package:flutter_blue_plus/src/bluetooth_characteristic.dart:157:7)
+<asynchronous suspension>
+#6      LeaTestBridge._readAse (package:sifli_companion/ble/lea_test_bridge.dart:347:19)
+<asynchronous suspension>
+#7      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-094009.442 [I] LEA: rx op=ase_config addr=FC:65:08:49:1B:58 ase=1
+20261124-094009.452 [I] LEA: op=ase_config error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-094009.453 [E] LEA: op=ase_config error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseConfig (package:sifli_companion/ble/lea_test_bridge.dart:291:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-094012.508 [I] LEA: rx op=read_ase addr=FC:65:08:49:1B:58
+20261124-094012.512 [I] LEA: op=read_ase error: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false, null, null)
+20261124-094012.513 [E] LEA: op=read_ase error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.readCharacteristic (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:247:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.read (package:flutter_blue_plus/src/bluetooth_characteristic.dart:157:7)
+<asynchronous suspension>
+#6      LeaTestBridge._readAse (package:sifli_companion/ble/lea_test_bridge.dart:347:19)
+<asynchronous suspension>
+#7      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-094152.946 [I] LEA: rx op=ase_qos addr=FC:65:08:49:1B:58 ase=1
+20261124-094152.959 [I] LEA: op=ase_qos error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-094152.961 [E] LEA: op=ase_qos error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseQos (package:sifli_companion/ble/lea_test_bridge.dart:327:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-094156.005 [I] LEA: rx op=ase_enable addr=FC:65:08:49:1B:58 ase=1
+20261124-094156.010 [I] LEA: op=ase_enable error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-094156.013 [E] LEA: op=ase_enable error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseEnable (package:sifli_companion/ble/lea_test_bridge.dart:336:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-094159.062 [I] LEA: rx op=read_ase addr=FC:65:08:49:1B:58
+20261124-094159.066 [I] LEA: op=read_ase error: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false, null, null)
+20261124-094159.067 [E] LEA: op=read_ase error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.readCharacteristic (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:247:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.read (package:flutter_blue_plus/src/bluetooth_characteristic.dart:157:7)
+<asynchronous suspension>
+#6      LeaTestBridge._readAse (package:sifli_companion/ble/lea_test_bridge.dart:347:19)
+<asynchronous suspension>
+#7      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-095835.159 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-095835.159 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-095835.357 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-100045.447 [I] LEA: rx op=status addr=FC:65:08:49:1B:58
+20261124-100045.450 [I] LEA: status device=FC:65:08:49:1B:58 connected=true mtu=247 bond=bonded enc=assumed(bonded) cp=false sinkAse=false notify=false ase=n/a queued=0 busy=true managerConnections=FC:65:08:49:1B:58
+20261124-100209.053 [I] LEA: rx op=connect addr=FC:65:08:49:1B:58
+20261124-100209.054 [I] LEA: connect attempt 1/3 addr=FC:65:08:49:1B:58
+20261124-100209.227 [I] LEA: connect ok addr=FC:65:08:49:1B:58 id=FC:65:08:49:1B:58 mtu=247
+20261124-100242.955 [I] LEA: rx op=bond addr=FC:65:08:49:1B:58
+20261124-100242.957 [I] LEA: bond pre state=bonded
+20261124-100242.959 [I] LEA: bond skipped: already bonded
+20261124-100244.514 [I] LEA: rx op=discover addr=FC:65:08:49:1B:58
+20261124-100244.518 [I] LEA: discover: gatt cache cleared
+20261124-100245.035 [I] LEA: discover ok services=5
+20261124-100245.037 [I] LEA: service 1850 chars=[2bc9,2bca,2bcb,2bcc,2bcd,2bce]
+20261124-100245.039 [I] LEA: service 1800 chars=[2a00,2a01,2aa6,2a04]
+20261124-100245.041 [I] LEA: service 1801 chars=[2a05]
+20261124-100245.042 [I] LEA: service ff10 chars=[ff11,ff12,ff13,ff14,ff15,ff16,ff17,ff19,ff1a]
+20261124-100245.043 [I] LEA: service 184e (ASCS) chars=[2bc6,2bc4,2bc5]
+20261124-100245.044 [I] LEA: discover: CP 0x2BC6 ready
+20261124-100245.045 [I] LEA: discover: Sink ASE 0x2BC4 ready
+20261124-100247.078 [I] LEA: rx op=ase_config addr=FC:65:08:49:1B:58 ase=1
+20261124-100247.082 [I] LEA: op=ase_config error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-100247.083 [E] LEA: op=ase_config error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseConfig (package:sifli_companion/ble/lea_test_bridge.dart:291:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-100248.643 [I] LEA: rx op=ase_qos addr=FC:65:08:49:1B:58 ase=1
+20261124-100248.647 [I] LEA: op=ase_qos error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-100248.648 [E] LEA: op=ase_qos error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseQos (package:sifli_companion/ble/lea_test_bridge.dart:327:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-100250.204 [I] LEA: rx op=ase_enable addr=FC:65:08:49:1B:58 ase=1
+20261124-100250.208 [I] LEA: op=ase_enable error: PlatformException(androidException, java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED., java.lang.SecurityException: Neither user 10297 nor current process has android.permission.BLUETOOTH_PRIVILEGED.
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3361)
+	at android.os.Parcel.createException(Parcel.java:3345)
+	at android.os.Parcel.readException(Parcel.java:3328)
+	at android.os.Parcel.readException(Parcel.java:3270)
+	at android.bluetooth.IBluetoothGatt$Stub$Proxy.registerForNotification(IBluetoothGatt.java:1304)
+	at android.bluetooth.BluetoothGatt.setCharacteristicNotification(BluetoothGatt.java:2077)
+	at com.jmx.flutter_blue_plus.FlutterBluePlusPlugin.onMethodCall(FlutterBluePlusPlugin.java:1148)
+	at io.flutter.plugin.common.MethodChannel$IncomingMethodCallHandler.onMessage(MethodChannel.java:267)
+	at io.flutter.embedding.engine.dart.DartMessenger.invokeHandler(DartMessenger.java:286)
+	at io.flutter.embedding.engine.dart.DartMessenger.lambda$dispatchMessageToQueue$0$io-flutter-embedding-engine-dart-DartMessenger(DartMessenger.java:313)
+	at io.flutter.embedding.engine.dart.DartMessenger$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+	at android.os.Handler.handleCallback(Handler.java:1029)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loopOnce(Looper.java:274)
+	at android.os.Looper.loop(Looper.java:369)
+	at android.app.ActivityThread.main(ActivityThread.java:10085)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:616)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1137)
+, null)
+20261124-100250.209 [E] LEA: op=ase_enable error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.setNotifyValue (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:327:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.setNotifyValue (package:flutter_blue_plus/src/bluetooth_characteristic.dart:298:11)
+<asynchronous suspension>
+#6      BleManager.setNotify (package:sifli_companion/ble/ble_manager.dart:757:18)
+<asynchronous suspension>
+#7      LeaTestBridge._ensureCpNotify (package:sifli_companion/ble/lea_test_bridge.dart:439:16)
+<asynchronous suspension>
+#8      LeaTestBridge._writeCpAndWait (package:sifli_companion/ble/lea_test_bridge.dart:396:5)
+<asynchronous suspension>
+#9      LeaTestBridge._aseEnable (package:sifli_companion/ble/lea_test_bridge.dart:336:5)
+<asynchronous suspension>
+#10     LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+
+20261124-100251.764 [I] LEA: rx op=read_ase addr=FC:65:08:49:1B:58
+20261124-100251.767 [I] LEA: op=read_ase error: PlatformException(readCharacteristic, gatt.readCharacteristic() returned false, null, null)
+20261124-100251.768 [E] LEA: op=read_ase error
+#0      StandardMethodCodec.decodeEnvelope (package:flutter/src/services/message_codecs.dart:653:7)
+#1      MethodChannel._invokeMethod (package:flutter/src/services/platform_channel.dart:366:18)
+<asynchronous suspension>
+#2      FlutterBluePlusAndroid._callAndroidMethod (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:441:17)
+<asynchronous suspension>
+#3      FlutterBluePlusAndroid.readCharacteristic (package:flutter_blue_plus_android/flutter_blue_plus_android.dart:247:12)
+<asynchronous suspension>
+#4      FlutterBluePlus._invokePlatform (package:flutter_blue_plus/src/flutter_blue_plus.dart:618:14)
+<asynchronous suspension>
+#5      BluetoothCharacteristic.read (package:flutter_blue_plus/src/bluetooth_characteristic.dart:157:7)
+<asynchronous suspension>
+#6      LeaTestBridge._readAse (package:sifli_companion/ble/lea_test_bridge.dart:347:19)
+<asynchronous suspension>
+#7      LeaTestBridge._drain (package:sifli_companion/ble/lea_test_bridge.dart:100:11)
+<asynchronous suspension>
+

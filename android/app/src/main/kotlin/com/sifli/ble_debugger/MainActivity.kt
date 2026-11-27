@@ -13,6 +13,7 @@ import android.os.Environment
 import android.os.Handler
 import android.os.Looper
 import android.provider.MediaStore
+import android.util.Log
 import android.view.Display
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
@@ -95,6 +96,42 @@ class MainActivity : FlutterActivity() {
                 else -> result.notImplemented()
             }
         }
+
+        // adb 触发的 LE Audio ASCS 测试入口：把原生命令总线接到 Flutter 侧
+        // LeaTestBridge（lib/ble/lea_test_bridge.dart）。
+        val leaChannel = MethodChannel(
+            flutterEngine.dartExecutor.binaryMessenger,
+            LeaCommandBus.CHANNEL,
+        )
+        leaChannel.setMethodCallHandler { call, result ->
+            when (call.method) {
+                // Dart 侧日志镜像到 logcat tag LEA_TEST，便于 `adb logcat -s LEA_TEST` 观察。
+                "log" -> {
+                    val message = call.argument<String>("message") ?: ""
+                    Log.i(LeaCommandBus.TAG, "dart $message")
+                    result.success(true)
+                }
+                else -> result.notImplemented()
+            }
+        }
+        LeaCommandBus.attach(leaChannel)
+    }
+
+    /**
+     * 支持 `am start -n .../.MainActivity -e op ...` 在应用已在前台时触发；
+     * 常用路径仍是广播 → [LeaTestReceiver]。
+     */
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        val command = LeaTestReceiver.parseIntent(intent) ?: return
+        Log.i(LeaCommandBus.TAG, "new intent op=${command["op"]}")
+        LeaCommandBus.enqueue(command)
+    }
+
+    override fun onDestroy() {
+        LeaCommandBus.detach()
+        super.onDestroy()
     }
 
     /**

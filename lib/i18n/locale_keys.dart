@@ -120,8 +120,7 @@ abstract class LocaleKeys {
   static const dbgSimPushNotify = 'dbg_sim_push_notify';
   static const dbgSimNotifyAuto = 'dbg_sim_notify_auto';
   static const dbgSimNotifyIntervalMs = 'dbg_sim_notify_interval_ms';
-  static const dbgSimNotifyIntervalInvalid =
-      'dbg_sim_notify_interval_invalid';
+  static const dbgSimNotifyIntervalInvalid = 'dbg_sim_notify_interval_invalid';
   static const dbgSimNotifyAutoInc = 'dbg_sim_notify_auto_inc';
   static const dbgSimNotifyAutoIncHint = 'dbg_sim_notify_auto_inc_hint';
   static const dbgSimNotifyAutoIncOn = 'dbg_sim_notify_auto_inc_on';
@@ -130,7 +129,8 @@ abstract class LocaleKeys {
   static const dbgSimKvHint = 'dbg_sim_kv_hint';
   static const dbgSimAdvertisingBanner = 'dbg_sim_advertising_banner';
   static const dbgModeSwitchTitle = 'dbg_mode_switch_title';
-  static const dbgModeSwitchToPeripheralBody = 'dbg_mode_switch_to_peripheral_body';
+  static const dbgModeSwitchToPeripheralBody =
+      'dbg_mode_switch_to_peripheral_body';
   static const dbgModeSwitchLeavePeripheralBody =
       'dbg_mode_switch_leave_peripheral_body';
   static const dbgModeSwitchConfirm = 'dbg_mode_switch_confirm';
@@ -318,6 +318,79 @@ abstract class LocaleKeys {
   static const dbgLogDiscovering = 'dbg_log_discovering';
   static const dbgLogDiscovered = 'dbg_log_discovered';
   static const dbgLogConnectFailed = 'dbg_log_connect_failed';
+
+  // —— 设备文件（BLE MTP / Companion FS）——
+  static const dbgFsTab = 'dbg_fs_tab';
+  static const dbgFsTitle = 'dbg_fs_title';
+  static const dbgFsNoDevice = 'dbg_fs_no_device';
+  static const dbgFsNoDeviceHint = 'dbg_fs_no_device_hint';
+  static const dbgFsConnecting = 'dbg_fs_connecting';
+  static const dbgFsDisconnected = 'dbg_fs_disconnected';
+  static const dbgFsDisconnectedHint = 'dbg_fs_disconnected_hint';
+  static const dbgFsReconnect = 'dbg_fs_reconnect';
+  static const dbgFsSelectDevice = 'dbg_fs_select_device';
+  static const dbgFsUp = 'dbg_fs_up';
+  static const dbgFsDir = 'dbg_fs_dir';
+  static const dbgFsEmptyDir = 'dbg_fs_empty_dir';
+  static const dbgFsEmptyDirHint = 'dbg_fs_empty_dir_hint';
+  static const dbgFsUpload = 'dbg_fs_upload';
+  static const dbgFsDownload = 'dbg_fs_download';
+  static const dbgFsMkdir = 'dbg_fs_mkdir';
+  static const dbgFsDelete = 'dbg_fs_delete';
+  static const dbgFsRename = 'dbg_fs_rename';
+  static const dbgFsMore = 'dbg_fs_more';
+  static const dbgFsPair = 'dbg_fs_pair';
+  static const dbgFsPaired = 'dbg_fs_paired';
+  static const dbgFsUnpaired = 'dbg_fs_unpaired';
+  static const dbgFsPairTitle = 'dbg_fs_pair_title';
+  static const dbgFsPairBody = 'dbg_fs_pair_body';
+  static const dbgFsPairLater = 'dbg_fs_pair_later';
+  static const dbgFsPairFailed = 'dbg_fs_pair_failed';
+  static const dbgFsPairNeeded = 'dbg_fs_pair_needed';
+  static const dbgFsMtu = 'dbg_fs_mtu';
+  static const dbgFsItemCount = 'dbg_fs_item_count';
+  static const dbgFsTotalSize = 'dbg_fs_total_size';
+  static const dbgFsDeleteFileBody = 'dbg_fs_delete_file_body';
+  static const dbgFsDeleteDirBody = 'dbg_fs_delete_dir_body';
+  static const dbgFsNewFolderTitle = 'dbg_fs_new_folder_title';
+  static const dbgFsNewFolderHint = 'dbg_fs_new_folder_hint';
+  static const dbgFsRenameTitle = 'dbg_fs_rename_title';
+  static const dbgFsRenameHint = 'dbg_fs_rename_hint';
+  static const dbgFsCreate = 'dbg_fs_create';
+  static const dbgFsApply = 'dbg_fs_apply';
+  static const dbgFsInvalidName = 'dbg_fs_invalid_name';
+  static const dbgFsUploading = 'dbg_fs_uploading';
+  static const dbgFsDownloading = 'dbg_fs_downloading';
+  static const dbgFsDownloaded = 'dbg_fs_downloaded';
+  static const dbgFsUploaded = 'dbg_fs_uploaded';
+  static const dbgFsDeleted = 'dbg_fs_deleted';
+  static const dbgFsMkdirDone = 'dbg_fs_mkdir_done';
+  static const dbgFsRenamed = 'dbg_fs_renamed';
+  static const dbgFsOpFailed = 'dbg_fs_op_failed';
+  static const dbgFsNoService = 'dbg_fs_no_service';
+  static const dbgFsRetry = 'dbg_fs_retry';
+  static const dbgFsErrEio = 'dbg_fs_err_eio';
+  static const dbgFsErrLink = 'dbg_fs_err_link';
+  static const dbgFsErrTimeout = 'dbg_fs_err_timeout';
+  static const dbgFsErrStall = 'dbg_fs_err_stall';
+  static const dbgFsDevStatus = 'dbg_fs_dev_status';
+  static const dbgFsStatusSubscribed = 'dbg_fs_status_subscribed';
+  static const dbgFsStatusNotSubscribed = 'dbg_fs_status_not_subscribed';
+  static const dbgFsStatusEmpty = 'dbg_fs_status_empty';
+  static const dbgFsLastNotify = 'dbg_fs_last_notify';
+  static const dbgFsBattery = 'dbg_fs_battery';
+  static const dbgFsUptime = 'dbg_fs_uptime';
+  static const dbgFsStorageFree = 'dbg_fs_storage_free';
+  static const dbgFsPeriodic = 'dbg_fs_periodic';
+  static const dbgFsPeriodicHint = 'dbg_fs_periodic_hint';
+  static const dbgFsPeriodicOk = 'dbg_fs_periodic_ok';
+  static const dbgFsPeriodicFail = 'dbg_fs_periodic_fail';
+  static const dbgFsPeriodicSkip = 'dbg_fs_periodic_skip';
+  static const dbgFsPeriodicLast = 'dbg_fs_periodic_last';
+  static const dbgFsPeriodicIdle = 'dbg_fs_periodic_idle';
+  static const dbgFsPeriodicStable = 'dbg_fs_periodic_stable';
+  static const dbgFsPeriodicResultOk = 'dbg_fs_periodic_result_ok';
+  static const dbgFsPeriodicResultFail = 'dbg_fs_periodic_result_fail';
 
   // —— 日志 ——
   static const logTitle = 'log_title';

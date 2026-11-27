@@ -49,6 +49,14 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
+        <!-- adb 触发 LE Audio ASCS 测试：显式广播 -n 指定即可，无需启动 UI。 -->
+        <receiver
+            android:name=".LeaTestReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.sifli.ble_debugger.LEA"/>
+            </intent-filter>
+        </receiver>
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />

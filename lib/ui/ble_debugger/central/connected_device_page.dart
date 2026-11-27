@@ -838,6 +838,14 @@ class _ConnectedDevicePageState extends State<ConnectedDevicePage>
             icon: const Icon(Icons.more_vert, color: Colors.white),
             onSelected: (v) {
               switch (v) {
+                case 'files':
+                  final device = _device;
+                  if (device != null) {
+                    Get.toNamed(
+                      AppRoutes.bleDebuggerFiles,
+                      arguments: device,
+                    );
+                  }
                 case 'export':
                   _exportOrShare(share: false);
                 case 'share':
@@ -847,6 +855,10 @@ class _ConnectedDevicePageState extends State<ConnectedDevicePage>
               }
             },
             itemBuilder: (_) => [
+              PopupMenuItem(
+                value: 'files',
+                child: Text(LocaleKeys.dbgFsTitle.tr),
+              ),
               PopupMenuItem(
                 value: 'export',
                 child: Text(LocaleKeys.dbgExportLog.tr),

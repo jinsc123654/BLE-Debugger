@@ -6,6 +6,7 @@ import 'package:sifli_companion/ui/ble_debugger/central/device_detail_page.dart'
 import 'package:sifli_companion/ui/ble_debugger/central/device_history_page.dart';
 import 'package:sifli_companion/ui/ble_debugger/central/send_history_page.dart';
 import 'package:sifli_companion/ui/ble_debugger/central/hidden_devices_page.dart';
+import 'package:sifli_companion/ui/ble_debugger/files/companion_fs_page.dart';
 import 'package:sifli_companion/ui/ble_debugger/peripheral/peripheral_custom_list_page.dart';
 import 'package:sifli_companion/ui/ble_debugger/peripheral/peripheral_custom_page.dart';
 import 'package:sifli_companion/ui/ble_debugger/settings/about_page.dart';
@@ -60,6 +61,10 @@ class AppPages {
     GetPage(
       name: AppRoutes.bleDebuggerChar,
       page: () => const ConnectedDevicePage(),
+    ),
+    GetPage(
+      name: AppRoutes.bleDebuggerFiles,
+      page: () => const CompanionFsPage(),
     ),
     GetPage(
       name: AppRoutes.bleDebuggerPeripheralCustom,

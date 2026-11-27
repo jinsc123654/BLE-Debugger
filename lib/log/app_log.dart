@@ -136,7 +136,22 @@ class AppLog {
       '${t.second.toString().padLeft(2, '0')}.'
       '${t.millisecond.toString().padLeft(3, '0')}';
 
-  static Future<void> _write(String level, String tag, String message) async {
+  /// 串行写队列：并发打日志时避免 `_sink.write` 与 `flush` 交叉，
+  /// 触发 “Bad state: StreamSink is bound to a stream”。
+  static Future<void> _writeQueue = Future<void>.value();
+
+  static Future<void> _write(String level, String tag, String message) {
+    final next = _writeQueue.then((_) => _writeNow(level, tag, message));
+    // 单条失败不阻塞后续写入。
+    _writeQueue = next.catchError((Object _) {});
+    return next;
+  }
+
+  static Future<void> _writeNow(
+    String level,
+    String tag,
+    String message,
+  ) async {
     if (kIsWeb || _dir == null) {
       debugPrint('[$level] $tag: $message');
       return;
